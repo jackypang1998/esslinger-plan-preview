@@ -1,9 +1,7 @@
 {
-  "api_base": "https://yaqcq-104-28-193-106.free.pinggy.net",
-  "provider": "pinggy",
-  "serveo": null,
-  "lhr": null,
-  "pinggy_free": "https://yaqcq-104-28-193-106.free.pinggy.net",
-  "pinggy_run": "https://wbgvk-104-28-193-106.run.pinggy-free.link",
-  "updated_at": "2026-11-30T16:10:25+08:00"
+  "serveo": "https://adae2bf5d72d162d-115-206-150-162.serveousercontent.com",
+  "lhr": "https://db429b3f1ea420.app.lhr.life",
+  "pinggy_free": "https://hrzws-115-206-150-162.free.pinggy.net",
+  "pinggy_run": "https://zngvr-115-206-150-162.run.pinggy-free.link",
+  "updated_at": "2026-11-30T18:02:00+08:00"
 }
