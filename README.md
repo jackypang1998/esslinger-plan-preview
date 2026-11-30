@@ -6,10 +6,9 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Serveo）**: https://8e49a085f72d7f71-122-231-197-94.serveousercontent.com
-- 备用 localhost.run: https://ebe2b090515904.app.lhr.life
-- 备用 Pinggy: https://qliqm-122-231-197-94.free.pinggy.net
-- 备用 Pinggy run: https://ecfku-122-231-197-94.run.pinggy-free.link
+- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://yaqcq-104-28-193-106.free.pinggy.net
+- 备用 Pinggy run: https://wbgvk-104-28-193-106.run.pinggy-free.link
+- Serveo / localhost.run：本轮经 corkscrew 127.0.0.1:8791 重开失败（egress Pingora HTTP 400）
 
 ## 启动
 
