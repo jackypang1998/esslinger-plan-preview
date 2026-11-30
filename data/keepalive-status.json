@@ -36,7 +36,7 @@
   "public_pinggy_get": "200",
   "public_pinggy_run_get": "200",
   "public_get_recheck": "200",
-  "push_commit": null,
+  "push_commit": "76cc5a994b89063e0900af80cd7e147de0eec086",
   "push_commit_api_base": "https://mkrnl-122-231-197-94.free.pinggy.net",
   "events": [
     "local_server_ok",
@@ -45,10 +45,10 @@
     "lhr_reopen_failed_connection_closed",
     "pinggy_alive_api_base_rotated",
     "pinggy_get_post_options_ok",
-    "api_base_push_pending",
+    "api_base_pushed_pages",
     "need_user_notify_false"
   ],
-  "note": "keepalive 2026-11-30T14:05:11+08:00 Asia/Shanghai: local 200. Serveo/LHR fail. Pinggy https://mkrnl-122-231-197-94.free.pinggy.net GET/POST/OPTIONS 200/200/204 (run 200). need_user_notify false.",
+  "note": "keepalive 2026-11-30T14:05:11+08:00 Asia/Shanghai: local 200. Serveo/LHR fail. Pinggy https://mkrnl-122-231-197-94.free.pinggy.net GET/POST/OPTIONS 200/200/204 (run 200). need_user_notify false. pushed 76cc5a9.",
   "ok": true,
   "tunnel_ok": true
 }
