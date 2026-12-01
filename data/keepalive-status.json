@@ -32,9 +32,9 @@
   "last_ok": "2026-12-01T18:07:21+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "c81d5c4b33ca2fa86a889edf4a6ceac7f5b25dd2",
   "push_commit_api_base": "https://92c650b05c508c77-122-231-235-123.serveousercontent.com",
-  "api_base_commit": null,
+  "api_base_commit": "c81d5c4b33ca2fa86a889edf4a6ceac7f5b25dd2",
   "events": [
     "local_server_ok",
     "prior_api_base_502_dead",
@@ -43,7 +43,8 @@
     "pinggy_alive_ok",
     "api_base_rotated_to_serveo",
     "serveo_public_get_post_options_ok",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "pushed_api_base"
   ],
   "note": "keepalive 2026-12-01T18:07:21+08:00 Asia/Shanghai: local 200/200. Prior Serveo API_BASE https://f2bcab9d2786f212-122-231-235-123.serveousercontent.com dead (ssh gone, public 502). Reopened Serveo https://92c650b05c508c77-122-231-235-123.serveousercontent.com GET/POST/OPTIONS 200/200/204 (stable recheck). LHR https://8134d848c6d93c.app.lhr.life GET/POST 200. Pinggy https://jebdo-104-28-193-107.run.pinggy-free.link GET/POST 200. Chose Serveo as API_BASE. need_user_notify false (last_ok 2026-12-01T17:14:17+08:00, recovered <3h)."
 }
