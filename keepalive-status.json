@@ -36,7 +36,7 @@
   "public_pinggy_run_get": "200",
   "public_pinggy_free_get": "200",
   "public_get_recheck": "200",
-  "push_commit": null,
+  "push_commit": "bf4acb64ff50c804ab93dfa8569ffbe5b531d908",
   "push_commit_api_base": "https://xwvhm-101-71-52-6.run.pinggy-free.link",
   "events": [
     "local_server_ok",
@@ -44,9 +44,10 @@
     "lhr_up_but_get_502_post_flaky",
     "pinggy_url_rotated_ok",
     "api_base_switched_to_pinggy",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "pushed_pages"
   ],
-  "note": "keepalive 2026-12-01T12:03:56+08:00 Asia/Shanghai: local 200/200. Serveo reopen failed (connection closed). LHR https://3a2ef9dd84a6d4.app.lhr.life up but GET 502. Pinggy https://xwvhm-101-71-52-6.run.pinggy-free.link GET/POST/OPTIONS 200/200/204 free 200. API_BASE switched to Pinggy. need_user_notify false.",
+  "note": "keepalive 2026-12-01T12:03:56+08:00 Asia/Shanghai: local 200/200. Serveo reopen failed (connection closed). LHR https://3a2ef9dd84a6d4.app.lhr.life up but GET 502. Pinggy https://xwvhm-101-71-52-6.run.pinggy-free.link GET/POST/OPTIONS 200/200/204 free 200. API_BASE switched to Pinggy. need_user_notify false; pushed bf4acb64ff50c804ab93dfa8569ffbe5b531d908.",
   "ok": true,
   "tunnel_ok": true
 }
