@@ -6,9 +6,9 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://twncl-2a09-bac5-1ee8-26be--3dc-3c.run.pinggy-free.link
-- 备用 Pinggy free / run: https://rpsse-2a09-bac5-1ee8-26be--3dc-3c.free.pinggy.net / https://twncl-2a09-bac5-1ee8-26be--3dc-3c.run.pinggy-free.link
-- 备用 localhost.run: https://012aa0984df817.app.lhr.life （free-tier 常 502，未作为 API_BASE）
+- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://eugzn-101-71-37-38.run.pinggy-free.link
+- 备用 Pinggy free / run: https://qfcsr-101-71-37-38.free.pinggy.net / https://eugzn-101-71-37-38.run.pinggy-free.link
+- 备用 localhost.run: https://012aa0984df817.app.lhr.life （进程在但未拿到公网 URL / free-tier 常 502，未作为 API_BASE）
 
 ## 启动
 
