@@ -1,7 +1,9 @@
 {
-  "serveo": null,
-  "lhr": "https://db429b3f1ea420.app.lhr.life",
-  "pinggy_free": "https://ctdgc-2a09-bac5-1ee9-4aa--77-ac.free.pinggy.net",
-  "pinggy_run": "https://qayek-2a09-bac5-1ee9-4aa--77-ac.run.pinggy-free.link",
-  "updated_at": "2026-11-30T19:05:50+08:00"
+  "updated_at": "2026-12-01T10:05:12+08:00",
+  "provider": "serveo",
+  "serveo": "https://0dac51e3ccccbd9d-122-231-168-200.serveousercontent.com",
+  "pinggy": "https://lbwbi-122-231-168-200.run.pinggy-free.link",
+  "pinggy_free": "https://cuecf-122-231-168-200.free.pinggy.net",
+  "lhr": "https://69033ce443eb3a.app.lhr.life",
+  "pages": "https://jackypang1998.github.io/esslinger-plan-preview/"
 }
