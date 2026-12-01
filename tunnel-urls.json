@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-01T11:06:31+08:00",
+  "updated_at": "2026-12-01T12:03:56+08:00",
   "provider": "pinggy",
+  "api_base": "https://xwvhm-101-71-52-6.run.pinggy-free.link",
+  "pinggy": "https://xwvhm-101-71-52-6.run.pinggy-free.link",
+  "pinggy_free": "https://gleke-101-71-52-6.free.pinggy.net",
+  "lhr": "https://3a2ef9dd84a6d4.app.lhr.life",
   "serveo": null,
-  "pinggy": "https://qbllh-101-71-37-102.run.pinggy-free.link",
-  "pinggy_free": "https://jbjbw-101-71-37-102.free.pinggy.net",
-  "lhr": "https://69033ce443eb3a.app.lhr.life",
   "pages": "https://jackypang1998.github.io/esslinger-plan-preview/"
 }
