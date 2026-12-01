@@ -33,14 +33,14 @@
   "public_pinggy_get": 200,
   "public_pinggy_run_get": 200,
   "public_pinggy_free_get": 200,
-  "public_get_recheck": null,
+  "public_get_recheck": 200,
   "tunnel_down_since": null,
   "last_ok": "2026-12-01T16:07:13+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "986a4122d4a93b50ecf5e165676de34797f3cb1d",
   "push_commit_api_base": "https://349fbf0f5f1614ba-122-231-235-123.serveousercontent.com",
-  "api_base_commit": null,
+  "api_base_commit": "986a4122d4a93b50ecf5e165676de34797f3cb1d",
   "events": [
     "local_server_ok",
     "prior_api_base_502_dead",
@@ -49,7 +49,8 @@
     "pinggy_alive_ok",
     "api_base_rotated_to_serveo",
     "serveo_public_get_post_options_ok",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "pushed_api_base"
   ],
   "note": "keepalive 2026-12-01T16:07:13+08:00 Asia/Shanghai: local 200/200. Prior LHR API_BASE https://c40829dc19ffec.app.lhr.life dead (ssh gone, public 502). Reopened Serveo https://349fbf0f5f1614ba-122-231-235-123.serveousercontent.com GET/POST/OPTIONS 200/200/204 (stable x2). LHR https://88f85df5e67436.app.lhr.life flaky. Pinggy https://isrrx-122-231-235-123.run.pinggy-free.link GET/POST 200. Chose Serveo as API_BASE. need_user_notify false (down since ~15:23 last_ok, recovered <3h)."
 }
