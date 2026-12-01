@@ -36,9 +36,9 @@
   "last_ok": "2026-12-01T20:09:07+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "00d10a52019c5c2a59806e41a5fd236a54a73cb1",
   "push_commit_api_base": "https://gksik-101-71-37-102.run.pinggy-free.link",
-  "api_base_commit": null,
+  "api_base_commit": "00d10a52019c5c2a59806e41a5fd236a54a73cb1",
   "events": [
     "local_server_ok",
     "prior_api_base_ptdfw_dead_000",
@@ -48,7 +48,8 @@
     "pinggy_run_get_post_options_ok",
     "pinggy_free_get_ok",
     "api_base_rotated_to_pinggy_run",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "pushed_api_base"
   ],
   "note": "keepalive 2026-12-01T20:09:07+08:00 Asia/Shanghai: local 200/200. Old API_BASE ptdfw dead. Supervisor Pinggy https://gksik-101-71-37-102.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free 200. Serveo remote closed no URL. LHR banner then no URL (killed). Promoted Pinggy run. need_user_notify false (recovered; last_ok refreshed)."
 }
