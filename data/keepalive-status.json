@@ -33,9 +33,9 @@
   "last_ok": "2026-12-01T17:00:19+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": "",
+  "push_commit": "5be6a878bca0a1e1d7e9f37ab44f1992173f541e",
   "push_commit_api_base": "https://e03a5a0e8c772359-122-231-168-200.serveousercontent.com",
-  "api_base_commit": "",
+  "api_base_commit": "5be6a878bca0a1e1d7e9f37ab44f1992173f541e",
   "events": [
     "local_server_ok",
     "prior_api_base_502_dead",
