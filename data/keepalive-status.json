@@ -39,7 +39,7 @@
   "last_ok": "2026-12-01T13:11:30+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "32c19734128045757fe4db09e7f1b2f895fa4163",
   "push_commit_api_base": "https://eugzn-101-71-37-38.run.pinggy-free.link",
   "events": [
     "local_server_ok",
@@ -48,7 +48,8 @@
     "pinggy_url_rotated_ok",
     "api_base_switched_to_pinggy",
     "public_api_ok",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "pushed_pages"
   ],
-  "note": "keepalive 2026-12-01T13:11:30+08:00 Asia/Shanghai: local 200/200. Serveo reopen failed (connection closed). LHR process up but no public URL. Pinggy https://eugzn-101-71-37-38.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. API_BASE switched to Pinggy. need_user_notify false."
+  "note": "keepalive 2026-12-01T13:11:30+08:00 Asia/Shanghai: local 200/200. Serveo reopen failed (connection closed). LHR process up but no public URL. Pinggy https://eugzn-101-71-37-38.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. API_BASE switched to Pinggy. need_user_notify false.; pushed 32c19734128045757fe4db09e7f1b2f895fa4163."
 }
