@@ -41,9 +41,9 @@
   "last_ok": "2026-12-02T17:00:39+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "d70d5fc890e5f99d2f974fa67b76f1cd245f035f",
   "push_commit_api_base": "https://jiwda-122-231-235-123.run.pinggy-free.link",
-  "api_base_commit": null,
+  "api_base_commit": "d70d5fc890e5f99d2f974fa67b76f1cd245f035f",
   "pages": "https://jackypang1998.github.io/esslinger-plan-preview/",
   "events": [
     "local_server_ok",
@@ -52,7 +52,8 @@
     "serveo_process_alive_no_url",
     "lhr_reopened_ok",
     "api_base_updated_pinggy",
+    "pages_pushed_d70d5fc",
     "need_user_notify_false"
   ],
-  "note": "keepalive 2026-12-02T17:00:39+08:00 Asia/Shanghai: local 200/200. API_BASE https://jiwda-122-231-235-123.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. Serveo no URL (ssh alive). LHR https://4de7bd61f20417.app.lhr.life post/options 200/204. need_user_notify false."
+  "note": "keepalive 2026-12-02T17:00:39+08:00 Asia/Shanghai: local 200/200. API_BASE https://jiwda-122-231-235-123.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. Serveo no URL (ssh alive). LHR https://4de7bd61f20417.app.lhr.life post/options 200/204. need_user_notify false. Pushed d70d5fc890e5f99d2f974fa67b76f1cd245f035f."
 }
