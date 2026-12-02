@@ -1,11 +1,8 @@
 {
-  "serveo": null,
-  "serveo_note": "connection closed by remote; no public URL this round",
+  "api_base": "https://cb24b7d150230ca9-101-71-52-38.serveousercontent.com",
+  "serveo": "https://cb24b7d150230ca9-101-71-52-38.serveousercontent.com",
+  "pinggy_run": "https://mlbqi-2a09-bac1-19c0--77-ac.run.pinggy-free.link",
+  "pinggy_free": "https://joilt-2a09-bac1-19c0--77-ac.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "got app.lhr.life URL but public 502 / cleaned",
-  "pinggy_run": "https://hmnpu-101-71-37-38.run.pinggy-free.link",
-  "pinggy_free": "https://bfgga-101-71-37-38.free.pinggy.net",
-  "api_base": "https://hmnpu-101-71-37-38.run.pinggy-free.link",
-  "api_base_provider": "pinggy",
-  "updated_at": "2026-12-02T10:05:06+08:00"
+  "updated_at": "2026-12-02T11:05:52+0800"
 }
