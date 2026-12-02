@@ -36,9 +36,9 @@
   "last_ok": "2026-12-02T10:10:48+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "cd8661476a6ba4684022f6e67f8b47cde83a35bd",
   "push_commit_api_base": "https://hmnpu-101-71-37-38.run.pinggy-free.link",
-  "api_base_commit": null,
+  "api_base_commit": "cd8661476a6ba4684022f6e67f8b47cde83a35bd",
   "events": [
     "local_server_ok",
     "prior_api_base_ptztc_dead_000",
@@ -49,7 +49,8 @@
     "pinggy_free_get_ok",
     "api_base_rotated_to_pinggy_run",
     "options_204",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "pushed_api_base"
   ],
-  "note": "keepalive 2026-12-02T10:10:48+08:00 Asia/Shanghai: local 200/200. Old API_BASE ptztc dead. Supervisor Pinggy https://hmnpu-101-71-37-38.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free 200. Serveo remote closed no URL. LHR got app.lhr.life but public 502 (killed). Promoted Pinggy run, pushing. need_user_notify false (recovered; last_ok refreshed)."
+  "note": "keepalive 2026-12-02T10:10:48+08:00 Asia/Shanghai: local 200/200. Old API_BASE ptztc dead. Supervisor Pinggy https://hmnpu-101-71-37-38.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free 200. Serveo remote closed no URL. LHR got app.lhr.life but public 502 (killed). Promoted Pinggy run, pushed cd86614. need_user_notify false (recovered; last_ok refreshed)."
 }
