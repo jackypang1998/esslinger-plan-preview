@@ -8,7 +8,7 @@
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
 - **反馈 API 隧道（当前 API_BASE / Pinggy run）**: https://jiwda-122-231-235-123.run.pinggy-free.link
 - 备用 Pinggy free: https://jlvjy-122-231-235-123.free.pinggy.net
-- 备用 Serveo: （本轮未稳定出 URL）
+- 备用 Serveo: https://39936272582072b4-122-231-235-123.serveousercontent.com
 - 备用 localhost.run: https://4de7bd61f20417.app.lhr.life
 
 

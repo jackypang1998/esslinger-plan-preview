@@ -10,7 +10,7 @@
   "api_base_provider": "pinggy_run",
   "backups": {
     "pinggy_free": "https://jlvjy-122-231-235-123.free.pinggy.net",
-    "serveo": null,
+    "serveo": "https://39936272582072b4-122-231-235-123.serveousercontent.com",
     "lhr": "https://4de7bd61f20417.app.lhr.life"
   },
   "pinggy_pid": 503565,
@@ -53,7 +53,8 @@
     "lhr_reopened_ok",
     "api_base_updated_pinggy",
     "pages_pushed_d70d5fc",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "serveo_retry_ok"
   ],
   "note": "keepalive 2026-12-02T17:00:39+08:00 Asia/Shanghai: local 200/200. API_BASE https://jiwda-122-231-235-123.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. Serveo no URL (ssh alive). LHR https://4de7bd61f20417.app.lhr.life post/options 200/204. need_user_notify false. Pushed d70d5fc890e5f99d2f974fa67b76f1cd245f035f."
 }
