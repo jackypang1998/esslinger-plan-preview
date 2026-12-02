@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T17:00:39+08:00",
+  "checked_at": "2026-12-02T17:02:42+08:00",
   "routine": "定锚批隧道保活",
   "routine_id": "140f5553-3353-5be9-8889-b68eace0ee6e",
   "local_server": {
@@ -18,15 +18,15 @@
   "pinggy_pid_alive": true,
   "pinggy_has_public_url": true,
   "serveo_ssh_alive": true,
-  "serveo_ssh_pid": 504692,
+  "serveo_ssh_pid": 508008,
   "lhr_ssh_alive": true,
   "lhr_ssh_pid": 504693,
   "public_get_api": 200,
   "public_post_api": 200,
   "public_options_api": 204,
-  "public_serveo_get": null,
-  "public_serveo_post": null,
-  "public_serveo_options": null,
+  "public_serveo_get": 200,
+  "public_serveo_post": 200,
+  "public_serveo_options": 204,
   "public_lhr_get": 200,
   "public_lhr_post": 200,
   "public_lhr_options": 204,
@@ -38,23 +38,22 @@
   "public_pinggy_free_post": 200,
   "public_pinggy_free_options": null,
   "tunnel_down_since": null,
-  "last_ok": "2026-12-02T17:00:39+08:00",
+  "last_ok": "2026-12-02T17:02:42+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": "d70d5fc890e5f99d2f974fa67b76f1cd245f035f",
+  "push_commit": "28c9679490114d215b4ad4b8c85323b2575228bf",
   "push_commit_api_base": "https://jiwda-122-231-235-123.run.pinggy-free.link",
-  "api_base_commit": "d70d5fc890e5f99d2f974fa67b76f1cd245f035f",
+  "api_base_commit": "28c9679490114d215b4ad4b8c85323b2575228bf",
   "pages": "https://jackypang1998.github.io/esslinger-plan-preview/",
   "events": [
     "local_server_ok",
     "old_api_base_dead",
     "pinggy_new_url_ok_get_post_options",
-    "serveo_process_alive_no_url",
+    "serveo_retry_ok",
     "lhr_reopened_ok",
     "api_base_updated_pinggy",
-    "pages_pushed_d70d5fc",
-    "need_user_notify_false",
-    "serveo_retry_ok"
+    "pages_pushed_28c9679",
+    "need_user_notify_false"
   ],
-  "note": "keepalive 2026-12-02T17:00:39+08:00 Asia/Shanghai: local 200/200. API_BASE https://jiwda-122-231-235-123.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. Serveo no URL (ssh alive). LHR https://4de7bd61f20417.app.lhr.life post/options 200/204. need_user_notify false. Pushed d70d5fc890e5f99d2f974fa67b76f1cd245f035f."
+  "note": "keepalive 2026-12-02T17:02:42+08:00 Asia/Shanghai: local 200/200. API_BASE https://jiwda-122-231-235-123.run.pinggy-free.link GET/POST/OPTIONS 200/200/204. Serveo https://39936272582072b4-122-231-235-123.serveousercontent.com get/post/options=200/200/204. LHR https://4de7bd61f20417.app.lhr.life. Pushed 28c9679490114d215b4ad4b8c85323b2575228bf. need_user_notify false."
 }
