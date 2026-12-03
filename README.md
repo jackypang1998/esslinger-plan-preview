@@ -6,11 +6,11 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://oikpo-2a09-bac5-80ce-26be--3dc-67.run.pinggy-free.link
-- 备用 Pinggy run: https://oikpo-2a09-bac5-80ce-26be--3dc-67.run.pinggy-free.link
-- 备用 Pinggy free: https://bduck-2a09-bac5-80ce-26be--3dc-67.free.pinggy.net
-- 备用 Serveo: （本轮 corkscrew CONNECT 失败，Pingora 400，未建立）
-- 备用 localhost.run: （本轮 corkscrew CONNECT 失败，Pingora 400，未建立）
+- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://eakno-74-50-127-120.run.pinggy-free.link
+- 备用 Pinggy run: https://eakno-74-50-127-120.run.pinggy-free.link
+- 备用 Pinggy free: https://lqszw-74-50-127-120.free.pinggy.net
+- 备用 Serveo: （本轮 corkscrew banner timeout / 未稳定，未采用）
+- 备用 localhost.run: （本轮未拿到可用隧道 URL，未采用）
 
 
 
