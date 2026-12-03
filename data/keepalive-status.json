@@ -1,16 +1,16 @@
 {
-  "ts": "2026-12-03T09:09:47+08:00",
+  "ts": "2026-12-03T09:10:41+08:00",
   "zone": "Asia/Shanghai",
   "local_root": 200,
   "local_api": 200,
-  "api_base": "https://jwwyi-104-28-245-205.run.pinggy-free.link",
+  "api_base": "https://thccr-122-231-168-200.run.pinggy-free.link",
   "backups": {
-    "pinggy_free": "https://hewtj-104-28-245-205.free.pinggy.net",
+    "pinggy_free": "https://yaxhz-122-231-168-200.free.pinggy.net",
     "serveo": "https://315d103c542f177b-122-231-235-123.serveousercontent.com",
     "lhr": "https://35b62f637a0306.app.lhr.life"
   },
-  "pinggy_pid": 694540,
-  "pinggy_ssh_pid": 694540,
+  "pinggy_pid": 699327,
+  "pinggy_ssh_pid": 699327,
   "pinggy_pid_alive": true,
   "pinggy_has_public_url": true,
   "serveo_ssh_alive": false,
@@ -28,12 +28,12 @@
   "public_pinggy_free_get": 200,
   "public_pinggy_free_post": 200,
   "tunnel_down_since": null,
-  "last_ok": "2026-12-03T09:09:47+08:00",
+  "last_ok": "2026-12-03T09:10:41+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": "8d52110bb405166c1563de5136d7289d2199dc0e",
-  "push_commit_api_base": "https://jwwyi-104-28-245-205.run.pinggy-free.link",
-  "api_base_commit": "8d52110bb405166c1563de5136d7289d2199dc0e",
+  "push_commit": null,
+  "push_commit_api_base": "https://thccr-122-231-168-200.run.pinggy-free.link",
+  "api_base_commit": null,
   "pages": "https://jackypang1998.github.io/esslinger-plan-preview/",
   "events": [
     "local_server_ok",
@@ -41,9 +41,10 @@
     "serveo_reopen_failed",
     "lhr_reopen_failed",
     "pinggy_supervisor_live",
-    "pages_api_base_pushed_8d52110",
+    "pinggy_url_rotated_mid_run",
+    "pages_api_base_rotated",
     "end_of_run_probe_up",
     "need_user_notify_false"
   ],
-  "note": "keepalive 2026-12-03T09:09:47+08:00 Asia/Shanghai: local 200/200. End probe live=https://jwwyi-104-28-245-205.run.pinggy-free.link 200/200/204; free=https://hewtj-104-28-245-205.free.pinggy.net 200/200. Serveo/LHR reopen failed. Pages API_BASE rotated+pushed commit=8d52110bb405166c1563de5136d7289d2199dc0e. Continuous-down clock cleared by last_ok; need_user_notify false."
+  "note": "keepalive 2026-12-03T09:10:41+08:00 Asia/Shanghai: local 200/200. End probe live=https://thccr-122-231-168-200.run.pinggy-free.link 200/200/204; free=https://yaxhz-122-231-168-200.free.pinggy.net 200/200. Serveo/LHR reopen failed. Mid-run Pinggy flap; Pages API_BASE rotated to fresh URL (push pending). Continuous-down clock cleared by last_ok; need_user_notify false."
 }
