@@ -1,10 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "banner timeout via corkscrew this cycle; preferred but unavailable",
-  "pinggy_run": "https://csbdi-104-36-85-13.run.pinggy-free.link",
-  "pinggy_free": "https://eguhr-104-36-85-13.free.pinggy.net",
+  "serveo_note": "banner timeout / closed via corkscrew this cycle; preferred but unavailable",
+  "pinggy_run": "https://mndeu-2a09-bac5-7866-4aa--77-98.run.pinggy-free.link",
+  "pinggy_free": "https://yzqav-2a09-bac5-7866-4aa--77-98.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew ssh down",
-  "api_base": "https://csbdi-104-36-85-13.run.pinggy-free.link",
-  "updated_at": "2026-12-04T14:27:36+08:00"
+  "lhr_note": "corkscrew ssh closed immediately",
+  "api_base": "https://mndeu-2a09-bac5-7866-4aa--77-98.run.pinggy-free.link",
+  "updated_at": "2026-12-04T15:05:39+08:00"
 }
