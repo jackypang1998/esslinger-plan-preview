@@ -1,9 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "corkscrew to serveo.net:22 returns Pingora HTTP 400; brief reopen earlier this run died",
-  "pinggy_run": "https://qdgif-2a09-bac1-19a0--77-32.run.pinggy-free.link",
-  "pinggy_free": "https://wares-2a09-bac1-19a0--77-32.free.pinggy.net",
+  "serveo_note": "corkscrew→serveo.net Connection closed by UNKNOWN (Pingora/proxy); not adopted",
+  "pinggy_run": "https://ozotd-2a09-bac5-1eee-4aa--77-80.run.pinggy-free.link",
+  "pinggy_free": "https://qwmbh-2a09-bac5-1eee-4aa--77-80.free.pinggy.net",
   "lhr": null,
-  "api_base": "https://qdgif-2a09-bac1-19a0--77-32.run.pinggy-free.link",
-  "updated_at": "2026-12-04T12:05:57+08:00"
+  "lhr_note": "corkscrew→localhost.run Connection closed; not adopted",
+  "api_base": "https://ozotd-2a09-bac5-1eee-4aa--77-80.run.pinggy-free.link",
+  "updated_at": "2026-12-04T12:12:30+08:00"
 }

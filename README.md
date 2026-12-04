@@ -6,11 +6,11 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://qdgif-2a09-bac1-19a0--77-32.run.pinggy-free.link
-- 备用 Pinggy run: https://qdgif-2a09-bac1-19a0--77-32.run.pinggy-free.link
-- 备用 Pinggy free: https://wares-2a09-bac1-19a0--77-32.free.pinggy.net
-- 备用 Serveo: （本轮 corkscrew→serveo.net 被 Pingora 400 掐断，短暂重开后又断）
-- 备用 localhost.run: （corkscrew 同样失败；本轮未采用）
+- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://ozotd-2a09-bac5-1eee-4aa--77-80.run.pinggy-free.link
+- 备用 Pinggy run: https://ozotd-2a09-bac5-1eee-4aa--77-80.run.pinggy-free.link
+- 备用 Pinggy free: https://qwmbh-2a09-bac5-1eee-4aa--77-80.free.pinggy.net
+- 备用 Serveo: （本轮 corkscrew→serveo.net Connection closed / Pingora；未采用）
+- 备用 localhost.run: （corkscrew Connection closed；本轮未采用）
 
 
 ## 启动
