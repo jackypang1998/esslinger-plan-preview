@@ -19,7 +19,7 @@
   "tunnel_down_hours": 0,
   "notified_this_outage": false,
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "3fdc09842e4e810ee71418b94efa871e4ff68888",
   "push_commit_api_base": "https://ozotd-2a09-bac5-1eee-4aa--77-80.run.pinggy-free.link",
   "server_pid": 110787,
   "pinggy_ssh_pid": 1020920,
@@ -36,7 +36,8 @@
     "public_post_200",
     "public_options_204",
     "tunnel_down_since_null",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "api_base_rotated_and_pushed"
   ],
-  "note": "keepalive 2026-12-04T12:12:45+08:00 Asia/Shanghai: local 200/200. Prior API_BASE qdgif TLS EOF. Serveo/LHR corkscrew Connection closed. Supervisor Pinggy live ozotd GET/POST/OPTIONS 200/200/204 (free qwmbh also 200/200). Rotating API_BASE+push; tunnel_down_since=null; need_user_notify false."
+  "note": "keepalive 2026-12-04T12:12:45+08:00 Asia/Shanghai: local 200/200. Prior API_BASE qdgif TLS EOF. Serveo/LHR corkscrew Connection closed. Supervisor Pinggy live ozotd GET/POST/OPTIONS 200/200/204 (free qwmbh also 200/200). Rotating API_BASE+push; tunnel_down_since=null; need_user_notify false. Pushed commit 3fdc098."
 }
