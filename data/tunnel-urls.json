@@ -1,10 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "corkscrew CONNECT timed out banner exchange",
-  "pinggy_run": "https://xzvvd-2a09-bac5-7864-26be--3dc-3d.run.pinggy-free.link",
-  "pinggy_free": "https://qryca-2a09-bac5-7864-26be--3dc-3d.free.pinggy.net",
+  "serveo_note": "corkscrew CONNECT then Connection closed / no SSH banner; reopen failed",
+  "pinggy_run": "https://ixcia-2a09-bac5-80c8-26be--3dc-3e.run.pinggy-free.link",
+  "pinggy_free": "https://rcieo-2a09-bac5-80c8-26be--3dc-3e.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew CONNECT timed out banner exchange",
-  "api_base": "https://xzvvd-2a09-bac5-7864-26be--3dc-3d.run.pinggy-free.link",
-  "updated_at": "2026-12-04T16:19:22+08:00"
+  "lhr_note": "same Connection closed via corkscrew; not retained",
+  "api_base": "https://ixcia-2a09-bac5-80c8-26be--3dc-3e.run.pinggy-free.link",
+  "updated_at": "2026-12-04T18:14:18+08:00"
 }
