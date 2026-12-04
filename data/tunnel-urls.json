@@ -1,10 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "corkscrew Connection closed this cycle; preferred but unavailable",
-  "pinggy_run": "https://tsket-2a09-bac1-76a0-e5d0--77-72.run.pinggy-free.link",
-  "pinggy_free": "https://hakfz-2a09-bac1-76a0-e5d0--77-72.free.pinggy.net",
+  "serveo_note": "corkscrew intermittently closed; preferred but unavailable this cycle",
+  "pinggy_run": "https://ivoct-2a09-bac5-7867-4aa--77-b1.run.pinggy-free.link",
+  "pinggy_free": "https://zeown-2a09-bac5-7867-4aa--77-b1.free.pinggy.net",
   "lhr": null,
   "lhr_note": "corkscrew Connection closed",
-  "api_base": "https://tsket-2a09-bac1-76a0-e5d0--77-72.run.pinggy-free.link",
-  "updated_at": "2026-12-04T15:19:43+08:00"
+  "api_base": "https://ivoct-2a09-bac5-7867-4aa--77-b1.run.pinggy-free.link",
+  "updated_at": "2026-12-04T15:20:50+08:00"
 }
