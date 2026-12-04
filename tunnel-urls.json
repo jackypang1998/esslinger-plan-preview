@@ -1,10 +1,9 @@
 {
-  "serveo": "https://e5fd75b629c2583d-122-231-168-200.serveousercontent.com",
-  "serveo_note": "reopened via script -tt + corkscrew 8791; public API 200/200/204",
-  "lhr": null,
-  "lhr_note": "ssh process alive via corkscrew; no public URL printed this round",
-  "pinggy_run": "https://olpkm-122-231-168-200.run.pinggy-free.link",
-  "pinggy_free": "https://cmeeo-122-231-168-200.free.pinggy.net",
-  "api_base": "https://e5fd75b629c2583d-122-231-168-200.serveousercontent.com",
-  "updated_at": "2026-12-03T12:10:03+08:00"
+  "serveo": "https://febd0ebf9ed1d9c8-122-231-168-200.serveousercontent.com",
+  "serveo_note": "reopened via corkscrew 8791; public API 200/200/204; adopted as API_BASE",
+  "pinggy_run": "https://rfkqq-122-231-168-200.run.pinggy-free.link",
+  "pinggy_free": "https://vyunn-122-231-168-200.free.pinggy.net",
+  "localhost_run": null,
+  "api_base": "https://febd0ebf9ed1d9c8-122-231-168-200.serveousercontent.com",
+  "updated_at": "2026-12-04T11:02:30+08:00"
 }
