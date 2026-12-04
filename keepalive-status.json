@@ -19,7 +19,7 @@
   "tunnel_down_hours": 0,
   "notified_this_outage": false,
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "fe07a3606e9f2ceae61a79ce0c809869a7715a87",
   "push_commit_api_base": "https://kovgo-2a09-bac5-1ee9-26be--3dc-64.run.pinggy-free.link",
   "server_pid": 110787,
   "pinggy_ssh_pid": 1031451,
@@ -33,7 +33,8 @@
     "public_post_200",
     "public_options_204",
     "tunnel_down_since_null",
-    "need_user_notify_false"
+    "need_user_notify_false",
+    "api_base_rotated_and_pushed"
   ],
-  "note": "keepalive 2026-12-04T13:01:47+08:00 Asia/Shanghai: local 200/200. Serveo/LHR corkscrew closed. Stale jjsen TLS EOF; supervisor reopened Pinggy kovgo. Live API_BASE=https://kovgo-2a09-bac5-1ee9-26be--3dc-64.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free=https://gpafr-2a09-bac5-1ee9-26be--3dc-64.free.pinggy.net 200/200. tunnel_down_since=null; need_user_notify false."
+  "note": "keepalive 2026-12-04T13:01:47+08:00 Asia/Shanghai: local 200/200. Serveo/LHR corkscrew closed. Stale jjsen TLS EOF; supervisor reopened Pinggy kovgo. Live API_BASE=https://kovgo-2a09-bac5-1ee9-26be--3dc-64.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free=https://gpafr-2a09-bac5-1ee9-26be--3dc-64.free.pinggy.net 200/200. tunnel_down_since=null; need_user_notify false. Pushed commit fe07a36."
 }
