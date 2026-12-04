@@ -1,10 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "banner timeout / closed via corkscrew this cycle; preferred but unavailable",
-  "pinggy_run": "https://mndeu-2a09-bac5-7866-4aa--77-98.run.pinggy-free.link",
-  "pinggy_free": "https://yzqav-2a09-bac5-7866-4aa--77-98.free.pinggy.net",
+  "serveo_note": "got URL briefly then 502/remote closed; corkscrew CONNECT flaky",
+  "pinggy_run": "https://ichfr-104-28-204-116.run.pinggy-free.link",
+  "pinggy_free": "https://guepc-104-28-204-116.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew ssh closed immediately",
-  "api_base": "https://mndeu-2a09-bac5-7866-4aa--77-98.run.pinggy-free.link",
-  "updated_at": "2026-12-04T15:05:39+08:00"
+  "lhr_note": "corkscrew Connection closed",
+  "api_base": "https://ichfr-104-28-204-116.run.pinggy-free.link",
+  "updated_at": "2026-12-04T16:01:33+08:00"
 }
