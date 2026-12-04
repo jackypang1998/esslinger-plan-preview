@@ -1,10 +1,10 @@
 {
-  "serveo": "https://7297ac1f7c955d70-104-28-236-118.serveousercontent.com",
-  "serveo_note": "corkscrew ok GET/POST/OPTIONS 200/200/204",
-  "pinggy_run": "https://sjqdk-104-36-85-13.run.pinggy-free.link",
-  "pinggy_free": "https://vswco-104-36-85-13.free.pinggy.net",
-  "lhr": "https://70de5a26b74b93.app.lhr.life",
-  "lhr_note": "corkscrew up; GET slow/timeout risk, POST/OPTIONS ok",
-  "api_base": "https://7297ac1f7c955d70-104-28-236-118.serveousercontent.com",
-  "updated_at": "2026-12-04T14:01:31+08:00"
+  "serveo": "https://03ccf8c0bddbac7d-104-28-236-118.serveousercontent.com",
+  "serveo_note": "corkscrew ok after reopen; GET/POST/OPTIONS 200/200/204",
+  "pinggy_run": "https://fyhll-104-36-85-13.run.pinggy-free.link",
+  "pinggy_free": "https://timxb-104-36-85-13.free.pinggy.net",
+  "lhr": null,
+  "lhr_note": "ssh corkscrew live but URL not yet emitted in log (alt-screen); previous https://70de5a26b74b93.app.lhr.life stale",
+  "api_base": "https://03ccf8c0bddbac7d-104-28-236-118.serveousercontent.com",
+  "updated_at": "2026-12-04T14:18:23+08:00"
 }
