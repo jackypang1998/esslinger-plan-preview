@@ -18,9 +18,9 @@
   "last_ok": "2026-12-04T11:02:44+08:00",
   "notified_for_down_since": "2026-11-18T20:07:44+08:00",
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "c1355379323fe97cc834232e967fe3175d38b3f4",
   "push_commit_api_base": "https://febd0ebf9ed1d9c8-122-231-168-200.serveousercontent.com",
-  "api_base_commit": null,
+  "api_base_commit": "c1355379323fe97cc834232e967fe3175d38b3f4",
   "pages": "https://jackypang1998.github.io/esslinger-plan-preview/",
   "events": [
     "local_server_ok",
@@ -35,5 +35,5 @@
     "tunnel_down_since_null",
     "need_user_notify_false"
   ],
-  "note": "keepalive 2026-12-04T11:02:44+08:00 Asia/Shanghai: local 200/200. Serveo reopened via corkscrew 8791 API_BASE=https://febd0ebf9ed1d9c8-122-231-168-200.serveousercontent.com GET=200 POST=200 OPTIONS=204; Pinggy backup GET=200 POST=200; free GET=200. tunnel_down_since=null; need_user_notify false."
+  "note": "keepalive 2026-12-04T11:02:44+08:00 Asia/Shanghai: local 200/200. Serveo reopened via corkscrew 8791 API_BASE=https://febd0ebf9ed1d9c8-122-231-168-200.serveousercontent.com GET=200 POST=200 OPTIONS=204; Pinggy backup GET=200 POST=200; free GET=200. Pushed commit c135537. tunnel_down_since=null; need_user_notify false."
 }
