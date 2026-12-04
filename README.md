@@ -6,10 +6,10 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Serveo）**: https://554482eb168dfa6c-104-28-227-187.serveousercontent.com
-- 备用 localhost.run / serveo: Serveo 本轮可用并已设为 API_BASE；LHR GET 超时未保留
-- 备用 Pinggy run: https://hqxdq-74-50-127-120.run.pinggy-free.link
-- 备用 Pinggy free: https://vqjni-74-50-127-120.free.pinggy.net
+- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://rggbd-2a09-bac1-7680-99d8--3dc-24.run.pinggy-free.link
+- 备用 localhost.run / serveo: Serveo/LHR corkscrew CONNECT 后 SSH banner 变 Pingora 400，本轮未保留
+- 备用 Pinggy run: https://rggbd-2a09-bac1-7680-99d8--3dc-24.run.pinggy-free.link
+- 备用 Pinggy free: https://ogcql-2a09-bac1-7680-99d8--3dc-24.free.pinggy.net
 
 
 ## 启动
