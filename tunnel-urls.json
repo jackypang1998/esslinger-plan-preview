@@ -1,10 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "got URL briefly then 502/remote closed; corkscrew CONNECT flaky",
-  "pinggy_run": "https://zuxbe-104-36-85-13.run.pinggy-free.link",
-  "pinggy_free": "https://xdtsa-104-36-85-13.free.pinggy.net",
+  "serveo_note": "corkscrew Connection closed by UNKNOWN; preferred but unavailable",
+  "pinggy_run": "https://zdozo-2a09-bac1-76e0-99d8--77-bc.run.pinggy-free.link",
+  "pinggy_free": "https://ebyqu-2a09-bac1-76e0-99d8--77-bc.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew Connection closed",
-  "api_base": "https://zuxbe-104-36-85-13.run.pinggy-free.link",
-  "updated_at": "2026-12-04T16:05:14+08:00"
+  "lhr_note": "corkscrew Connection closed by UNKNOWN",
+  "api_base": "https://zdozo-2a09-bac1-76e0-99d8--77-bc.run.pinggy-free.link",
+  "updated_at": "2026-12-04T19:55:52+08:00"
 }
