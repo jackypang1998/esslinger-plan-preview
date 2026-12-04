@@ -6,12 +6,10 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://dhbvr-2a09-bac5-1eee-26be--3dc-29.run.pinggy-free.link
-- 备用 Pinggy run: https://dhbvr-2a09-bac5-1eee-26be--3dc-29.run.pinggy-free.link
-- 备用 Pinggy free: https://aozoo-2a09-bac5-1eee-26be--3dc-29.free.pinggy.net
-- 备用 Serveo: （本轮 corkscrew→serveo.net Connection closed；未采用）
-- 备用 localhost.run: （corkscrew Connection closed；未采用）
-
+- **反馈 API 隧道（当前 API_BASE / Serveo）**: https://7297ac1f7c955d70-104-28-236-118.serveousercontent.com
+- 备用 localhost.run: https://70de5a26b74b93.app.lhr.life
+- 备用 Pinggy run: https://sjqdk-104-36-85-13.run.pinggy-free.link
+- 备用 Pinggy free: https://vswco-104-36-85-13.free.pinggy.net
 
 
 ## 启动
