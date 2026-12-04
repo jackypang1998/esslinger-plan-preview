@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T16:02:34+08:00",
+  "checked_at": "2026-12-04T16:02:45+08:00",
   "tz": "Asia/Shanghai",
   "local_root_get": 200,
   "local_api_get": 200,
@@ -20,7 +20,7 @@
   "tunnel_down_hours": 0,
   "notified_this_outage": false,
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "fa6dff9ea2a476828af7121dac7f05af6e90347a",
   "push_commit_api_base": "https://cvuvx-104-36-85-13.run.pinggy-free.link",
   "server_pid": 110787,
   "serveo_ssh_pid": null,
@@ -38,7 +38,7 @@
     "public_options_204",
     "tunnel_down_since_null",
     "need_user_notify_false",
-    "api_base_rotated_pending_push"
+    "api_base_rotated_and_pushed"
   ],
-  "note": "keepalive 2026-12-04T16:02:34+08:00 Asia/Shanghai: local 200/200. Serveo/LHR unavailable. API_BASE Pinggy=https://cvuvx-104-36-85-13.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free=https://dihib-104-36-85-13.free.pinggy.net. tunnel_down_since=null; need_user_notify false."
+  "note": "keepalive 2026-12-04T16:02:45+08:00 Asia/Shanghai: local 200/200. Serveo/LHR unavailable. API_BASE Pinggy=https://cvuvx-104-36-85-13.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free=https://dihib-104-36-85-13.free.pinggy.net. tunnel_down_since=null; need_user_notify false. Pushed commit fa6dff9ea2a476828af7121dac7f05af6e90347a."
 }
