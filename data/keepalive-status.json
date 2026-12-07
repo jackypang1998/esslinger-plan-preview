@@ -23,7 +23,7 @@
   "tunnel_down_hours": 0,
   "notified_this_outage": false,
   "need_user_notify": false,
-  "push_commit": null,
+  "push_commit": "90223a58abb8b23a095011dcd00ea8e31138a47f",
   "push_commit_api_base": "https://ctycp-104-28-225-105.run.pinggy-free.link",
   "server_pid": 110787,
   "serveo_ssh_pid": null,
@@ -39,10 +39,10 @@
     "pinggy_supervisor_reopened_new_url",
     "pinggy_run_get_post_options_ok",
     "pinggy_free_get_post_options_ok",
-    "api_base_rotated_pending_push",
+    "api_base_rotated_and_pushed",
     "need_user_notify_False"
   ],
-  "note": "keepalive 2026-12-07T19:06:13+08:00 Asia/Shanghai: local 200/200/200. Old Pinggy TLS eof (expired free window). Serveo/LHR corkscrew Connection closed (not retained). Pinggy run https://ctycp-104-28-225-105.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free https://hdsbl-104-28-225-105.free.pinggy.net GET/POST/OPTIONS 200/200/204. API_BASE rotated; push pending. tunnel_down_since=null (recovered same run); need_user_notify False.",
+  "note": "keepalive 2026-12-07T19:06:13+08:00 Asia/Shanghai: local 200/200/200. Old Pinggy TLS eof (expired free window). Serveo/LHR corkscrew Connection closed (not retained). Pinggy run https://ctycp-104-28-225-105.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free https://hdsbl-104-28-225-105.free.pinggy.net GET/POST/OPTIONS 200/200/204. API_BASE rotated; pushed (90223a5). tunnel_down_since=null (recovered same run); need_user_notify False.",
   "status_commit": null,
   "prior_checked_at": "2026-12-07T18:08:40+08:00"
 }
