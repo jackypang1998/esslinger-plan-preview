@@ -6,10 +6,10 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://glicr-104-28-225-106.run.pinggy-free.link
-- 备用 localhost.run / serveo: Serveo 有 forwarding URL 但 GET 不完整(HTTP/2 INTERNAL_ERROR)/未保留；LHR 接通后 GET 截断超时、POST/OPTIONS 可用但未保留
-- 备用 Pinggy run: https://glicr-104-28-225-106.run.pinggy-free.link
-- 备用 Pinggy free: https://xmmkj-104-28-225-106.free.pinggy.net
+- **反馈 API 隧道（当前 API_BASE / Pinggy）**: https://yfqzg-2a09-bac1-19a0--3dc-8d.run.pinggy-free.link
+- 备用 localhost.run / serveo: corkscrew CONNECT 后 Connection closed by UNKNOWN；未保留
+- 备用 Pinggy run: https://yfqzg-2a09-bac1-19a0--3dc-8d.run.pinggy-free.link
+- 备用 Pinggy free: https://lunlt-2a09-bac1-19a0--3dc-8d.free.pinggy.net
 
 
 ## 启动
