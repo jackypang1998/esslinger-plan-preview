@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T11:00:50+08:00",
+  "checked_at": "2026-12-07T11:01:13+08:00",
   "tz": "Asia/Shanghai",
   "local_root": 200,
   "local_feedback_get": 200,
@@ -36,9 +36,9 @@
     "serveo_reopen_fail_connection_closed",
     "lhr_reopen_fail_connection_closed",
     "pinggy_supervisor_url_umtgu_get_post_options_ok",
-    "need_user_notify_False",
-    "api_base_rotated_to_pinggy_and_pushed"
+    "api_base_rotated_to_pinggy_and_pushed",
+    "need_user_notify_False"
   ],
-  "note": "keepalive 2026-12-07T11:00:50+08:00 Asia/Shanghai: local 200/200. Serveo/LHR corkscrew Connection closed; not retained. Pinggy run=https://umtgu-2a09-bac5-1eeb-26be--3dc-a.run.pinggy-free.link free=https://ojkiu-2a09-bac5-1eeb-26be--3dc-a.free.pinggy.net GET/POST/OPTIONS 200/200/204 via CONNECT+X-Pinggy-No-Screen. tunnel_down_since=null; need_user_notify False. Pushed 32380d5172f38ad7b4aca67246a3487dd8ce10ae.",
-  "status_commit": "32380d5172f38ad7b4aca67246a3487dd8ce10ae"
+  "note": "keepalive 2026-12-07T11:01:13+08:00 Asia/Shanghai: local 200/200. Serveo/LHR corkscrew Connection closed; not retained. Pinggy run=https://umtgu-2a09-bac5-1eeb-26be--3dc-a.run.pinggy-free.link free=https://ojkiu-2a09-bac5-1eeb-26be--3dc-a.free.pinggy.net GET/POST/OPTIONS 200/200/204. Pushed 32380d5172f38ad7b4aca67246a3487dd8ce10ae. tunnel_down_since=null; need_user_notify False.",
+  "status_commit": "bbeaa44eed2ba8b6e1be98f883418ab4d8ad433c"
 }
