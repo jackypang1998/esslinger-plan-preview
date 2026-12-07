@@ -1,8 +1,10 @@
 {
-  "api_base": "https://vzshq-2a09-bac5-21b7-26be--3dc-62.run.pinggy-free.link",
-  "pinggy_run": "https://vzshq-2a09-bac5-21b7-26be--3dc-62.run.pinggy-free.link",
-  "pinggy_free": "https://ytydd-2a09-bac5-21b7-26be--3dc-62.free.pinggy.net",
   "serveo": null,
+  "serveo_note": "corkscrew CONNECT then Connection closed by UNKNOWN; not retained",
+  "pinggy_run": "https://ycfgx-2a09-bac5-1eeb-26be--3dc-45.run.pinggy-free.link",
+  "pinggy_free": "https://fegip-2a09-bac5-1eeb-26be--3dc-45.free.pinggy.net",
   "lhr": null,
-  "checked_at": "2026-12-07T09:57:47+08:00"
+  "lhr_note": "corkscrew CONNECT then Connection closed by UNKNOWN; not retained",
+  "api_base": "https://ycfgx-2a09-bac5-1eeb-26be--3dc-45.run.pinggy-free.link",
+  "updated_at": "2026-12-07T13:05:52+08:00"
 }
