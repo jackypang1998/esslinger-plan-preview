@@ -1,10 +1,11 @@
 {
   "serveo": null,
-  "serveo_note": "corkscrew CONNECT then Connection closed by UNKNOWN; not retained",
-  "pinggy_run": "https://umtgu-2a09-bac5-1eeb-26be--3dc-a.run.pinggy-free.link",
-  "pinggy_free": "https://ojkiu-2a09-bac5-1eeb-26be--3dc-a.free.pinggy.net",
+  "serveo_note": "corkscrew_proxy then Connection closed by UNKNOWN; not retained",
+  "pinggy_run": "https://hkayy-104-28-225-106.run.pinggy-free.link",
+  "pinggy_free": "https://skols-104-28-225-106.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew CONNECT then Connection closed by UNKNOWN; not retained",
-  "api_base": "https://umtgu-2a09-bac5-1eeb-26be--3dc-a.run.pinggy-free.link",
-  "updated_at": "2026-12-07T11:00:34+08:00"
+  "lhr_note": "corkscrew_proxy then Connection closed by UNKNOWN; not retained",
+  "api_base": "https://hkayy-104-28-225-106.run.pinggy-free.link",
+  "updated_at": "2026-12-08T11:01:46+08:00",
+  "localhost_run": null
 }
