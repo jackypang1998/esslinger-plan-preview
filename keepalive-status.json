@@ -38,5 +38,7 @@
   "push_commit": "380ea4cc0932671993468f774e37ab45b2dea188",
   "push_commit_api_base": "https://zlput-2a09-bac1-19a0--77-53.run.pinggy-free.link",
   "push_ok": true,
-  "recheck_get": "200"
+  "recheck_get": "200",
+  "status_commit": "ba8495746326afc293842e0782e0e01aea11e9f7",
+  "remote_main": "ba8495746326afc293842e0782e0e01aea11e9f7"
 }
