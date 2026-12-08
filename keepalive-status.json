@@ -32,14 +32,16 @@
     "pinggy_ssh_reopened",
     "pinggy_run_get_post_options_ok",
     "pinggy_free_get_post_options_ok",
-    "api_base_updated_pending_push",
+    "api_base_updated_and_pushed",
     "latest_json_restored_after_probe",
     "need_user_notify_False"
   ],
-  "note": "keepalive 2026-12-08T11:12:40+08:00 Asia/Shanghai: local 200. Prior Pages API_BASE hkayy dead (box TLS EOF + external 500/502); Serveo/LHR Connection closed by UNKNOWN; reopened Pinggy supervisor pid 1682873 / ssh 1825566; run https://xotbx-2a09-bac1-1980--77-b2.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free https://mksvz-2a09-bac1-1980--77-b2.free.pinggy.net GET/POST/OPTIONS 200/200/204. Updated index/README API_BASE; push pending. No notify (outage <3h / tunnel restored).",
+  "note": "keepalive 2026-12-08T11:12:40+08:00 Asia/Shanghai: local 200. Prior Pages API_BASE hkayy dead (box TLS EOF + external 500/502); Serveo/LHR Connection closed by UNKNOWN; reopened Pinggy supervisor pid 1682873 / ssh 1825566; run https://xotbx-2a09-bac1-1980--77-b2.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free https://mksvz-2a09-bac1-1980--77-b2.free.pinggy.net GET/POST/OPTIONS 200/200/204. Updated index/README API_BASE; pushed c724eb3. No notify (outage <3h / tunnel restored).",
   "prior_checked_at": "2026-12-08T11:02:00+08:00",
   "proxy_mode": "pinggy_proxy_direct",
   "pages_api_base": "https://xotbx-2a09-bac1-1980--77-b2.run.pinggy-free.link",
   "live_url_files_synced": true,
-  "latest_restored_from": "20261208-095854.json"
+  "latest_restored_from": "20261208-095854.json",
+  "push_commit": "c724eb3b8fcc789b5c394802ab63640aff3dff50",
+  "push_commit_api_base": "https://xotbx-2a09-bac1-1980--77-b2.run.pinggy-free.link"
 }
