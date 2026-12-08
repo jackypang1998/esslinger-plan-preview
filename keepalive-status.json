@@ -43,5 +43,6 @@
   "live_url_files_synced": true,
   "latest_restored_from": "20261208-095854.json",
   "push_commit": "c724eb3b8fcc789b5c394802ab63640aff3dff50",
-  "push_commit_api_base": "https://xotbx-2a09-bac1-1980--77-b2.run.pinggy-free.link"
+  "push_commit_api_base": "https://xotbx-2a09-bac1-1980--77-b2.run.pinggy-free.link",
+  "status_commit": "c177872dd8fd264dc014cc7e18b58605032dab55"
 }
