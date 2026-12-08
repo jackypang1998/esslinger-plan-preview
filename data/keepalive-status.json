@@ -40,7 +40,7 @@
   "note": "keepalive 2026-12-08T09:59:04+08:00 Asia/Shanghai: local 200/200/200. Serveo/LHR Connection closed by UNKNOWN. Pinggy supervisor ssh alive; live run https://pwzae-2a09-bac5-1eea-4aa--77-b9.run.pinggy-free.link GET/POST/OPTIONS 200/200/204; free https://edxzn-2a09-bac5-1eea-4aa--77-b9.free.pinggy.net GET/POST/OPTIONS 200/200/204. Pages API_BASE was stale (prior mccns); rotated; tunnel_down_since=null; need_user_notify False.",
   "prior_checked_at": "2026-12-08T09:14:20+08:00",
   "proxy_mode": "pinggy_proxy_direct",
-  "push_commit": null,
+  "push_commit": "1d498f90f51e94247c1eee9d41d335f2a7c8d5ac",
   "push_commit_api_base": "https://pwzae-2a09-bac5-1eea-4aa--77-b9.run.pinggy-free.link",
   "status_commit": null
 }
