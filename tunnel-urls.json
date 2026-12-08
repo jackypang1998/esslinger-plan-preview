@@ -1,10 +1,9 @@
 {
+  "provider": "pinggy",
+  "api_base": "https://enumt-2a09-bac1-76c0-99d8--3dc-2a.run.pinggy-free.link",
+  "pinggy_run": "https://enumt-2a09-bac1-76c0-99d8--3dc-2a.run.pinggy-free.link",
+  "pinggy_free": "https://ixqeh-2a09-bac1-76c0-99d8--3dc-2a.free.pinggy.net",
   "serveo": null,
-  "serveo_note": "corkscrew CONNECT to serveo.net:22/:443 got HTTP/1.1 400 Pingora this run; not up",
-  "pinggy_run": "https://krpni-2a09-bac5-80c8-26be--3dc-5a.run.pinggy-free.link",
-  "pinggy_free": "https://hzsde-2a09-bac5-80c8-26be--3dc-5a.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew CONNECT to localhost.run got HTTP/1.1 400 Pingora this run; not up",
-  "api_base": "https://krpni-2a09-bac5-80c8-26be--3dc-5a.run.pinggy-free.link",
-  "updated_at": "2026-12-08T16:05:19+08:00"
+  "updated_at": "2026-12-08T18:57:20+08:00"
 }
