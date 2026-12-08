@@ -44,5 +44,6 @@
   "push_commit_api_base": "https://hkayy-104-28-225-106.run.pinggy-free.link",
   "pages_api_base": "https://hkayy-104-28-225-106.run.pinggy-free.link",
   "live_url_files_synced": true,
-  "latest_restored_from": "20261208-095854.json"
+  "latest_restored_from": "20261208-095854.json",
+  "status_commit": "5341ddeddb72b7e4ebc8874abda7d88513a168f7"
 }
