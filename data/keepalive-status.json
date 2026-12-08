@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T09:13:51+08:00",
+  "checked_at": "2026-12-08T09:14:17+08:00",
   "ok": true,
   "tunnel_provider": "pinggy",
   "local_root": 200,
@@ -42,5 +42,5 @@
   "proxy_mode": "pinggy_proxy_direct",
   "push_commit": "d18c9ff3146f6eacec23f8309105557fb525c7c7",
   "push_commit_api_base": "https://mccns-2a09-bac5-1eed-4aa--77-cf.run.pinggy-free.link",
-  "status_commit": null
+  "status_commit": "52ede57f12615c5b93a47dca85f77bdde0e7d0c2"
 }
