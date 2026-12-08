@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T12:01:20+08:00",
+  "checked_at": "2026-12-08T12:01:24+08:00",
   "tz": "Asia/Shanghai",
   "local_root_get": 200,
   "local_feedback_get": 200,
@@ -45,5 +45,5 @@
   "latest_restored_from": "pre-probe-latest",
   "push_commit": "c68aa857c1ea62aab0ecb7672f92cb4780a3762a",
   "push_commit_api_base": "https://ieypg-104-28-225-106.run.pinggy-free.link",
-  "status_commit": "c68aa857c1ea62aab0ecb7672f92cb4780a3762a"
+  "status_commit": "a7e373eac7c1a34ba40a7ba7f41933979faa4e51"
 }
