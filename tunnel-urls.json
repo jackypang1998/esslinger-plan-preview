@@ -1,10 +1,10 @@
 {
   "serveo": null,
-  "serveo_note": "corkscrew_proxy then Connection closed by UNKNOWN; not retained",
-  "pinggy_run": "https://dgclu-2a09-bac5-1eec-26be--3dc-15.run.pinggy-free.link",
-  "pinggy_free": "https://gyfec-2a09-bac5-1eec-26be--3dc-15.free.pinggy.net",
+  "serveo_note": "corkscrew CONNECT to serveo.net:22/:443 got HTTP/1.1 400 Pingora this run; not up",
+  "pinggy_run": "https://krpni-2a09-bac5-80c8-26be--3dc-5a.run.pinggy-free.link",
+  "pinggy_free": "https://hzsde-2a09-bac5-80c8-26be--3dc-5a.free.pinggy.net",
   "lhr": null,
-  "lhr_note": "corkscrew_proxy then Connection closed by UNKNOWN; not retained",
-  "api_base": "https://dgclu-2a09-bac5-1eec-26be--3dc-15.run.pinggy-free.link",
-  "updated_at": "2026-12-08T14:15:26+08:00"
+  "lhr_note": "corkscrew CONNECT to localhost.run got HTTP/1.1 400 Pingora this run; not up",
+  "api_base": "https://krpni-2a09-bac5-80c8-26be--3dc-5a.run.pinggy-free.link",
+  "updated_at": "2026-12-08T16:05:19+08:00"
 }

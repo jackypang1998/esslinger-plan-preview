@@ -1,10 +1,10 @@
 {
-  "serveo": "https://af9785cdfa031ab9-122-231-199-39.serveousercontent.com",
-  "serveo_note": "corkscrew up; POST 200 but GET/OPTIONS often 502; not retained as API_BASE",
-  "pinggy_run": "https://zlput-2a09-bac1-19a0--77-53.run.pinggy-free.link",
-  "pinggy_free": "https://yzmxo-2a09-bac1-19a0--77-53.free.pinggy.net",
-  "lhr": "https://bd35dd1d7da4a5.app.lhr.life",
-  "lhr_note": "corkscrew up; OPTIONS/POST ok, GET slow",
-  "api_base": "https://zlput-2a09-bac1-19a0--77-53.run.pinggy-free.link",
-  "updated_at": "2026-12-08T15:01:31+08:00"
+  "serveo": null,
+  "serveo_note": "corkscrew CONNECT to serveo.net:22/:443 got HTTP/1.1 400 Pingora this run; not up",
+  "pinggy_run": "https://krpni-2a09-bac5-80c8-26be--3dc-5a.run.pinggy-free.link",
+  "pinggy_free": "https://hzsde-2a09-bac5-80c8-26be--3dc-5a.free.pinggy.net",
+  "lhr": null,
+  "lhr_note": "corkscrew CONNECT to localhost.run got HTTP/1.1 400 Pingora this run; not up",
+  "api_base": "https://krpni-2a09-bac5-80c8-26be--3dc-5a.run.pinggy-free.link",
+  "updated_at": "2026-12-08T16:05:19+08:00"
 }
