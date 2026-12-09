@@ -36,17 +36,17 @@
     "latest_json_restored_after_probe",
     "need_user_notify_False"
   ],
-  "note": "keepalive 2026-12-09T10:01:40+08:00 Asia/Shanghai: local 200. Serveo/LHR corkscrew_proxy reopen failed. Stale rjtms/mbdsd TLS fail; restarted Pinggy via supervisor to qlvpn; GET/POST /api/feedback 200 on run+free. API_BASE switched and push pending. No notify (path up via pinggy).",
+  "note": "keepalive 2026-12-09T10:01:40+08:00 Asia/Shanghai: local 200. Serveo/LHR corkscrew_proxy reopen failed. Stale rjtms/mbdsd TLS fail; restarted Pinggy via supervisor to qlvpn; GET/POST /api/feedback 200 on run+free. API_BASE switched and pushed 627a4fe. No notify (path up via pinggy).",
   "prior_checked_at": "2026-12-09T09:14:43+08:00",
   "proxy_mode": "pinggy via pinggy_proxy_direct TLS; corkscrew_proxy 8791 broken for serveo/lhr SSH",
   "live_url_files_synced": true,
   "latest_restored_from": "latest.json.bak-keepalive-preprobe-current",
-  "push_commit": null,
+  "push_commit": "627a4fee70ec457dcdacda760aa36237b9f19e98",
   "push_commit_api_base": "https://qlvpn-2a09-bac1-76c0-99d8--77-d4.run.pinggy-free.link",
-  "push_ok": false,
+  "push_ok": true,
   "recheck_get": "200",
   "recheck_post": "200",
   "recheck_free_get": "200",
   "status_commit": null,
-  "remote_main": null
+  "remote_main": "627a4fe"
 }
