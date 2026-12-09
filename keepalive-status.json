@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T10:59:30+08:00",
+  "checked_at": "2026-12-09T10:59:46+08:00",
   "ok": true,
   "local_server": 200,
   "local_ok": true,
@@ -34,9 +34,10 @@
     "free_get_200",
     "api_base_updated_to_new_pinggy",
     "latest_json_restored_after_probe",
+    "pushed_69c24c2",
     "need_user_notify_False"
   ],
-  "note": "keepalive 2026-12-09T10:59:30+08:00 Asia/Shanghai: local 200. Serveo/LHR corkscrew reopen failed. Stale xhohp TLS fail; restarted Pinggy via supervisor to wownv; GET/POST /api/feedback 200 on run+free. API_BASE switched; push pending. No notify (path up via pinggy).",
+  "note": "keepalive 2026-12-09T10:59:46+08:00 Asia/Shanghai: local 200. Serveo/LHR corkscrew reopen failed. Stale xhohp TLS fail; restarted Pinggy via supervisor to wownv; GET/POST /api/feedback 200 on run+free. API_BASE switched and pushed 69c24c2. No notify (path up via pinggy).",
   "prior_checked_at": "2026-12-09T10:12:55+08:00",
   "proxy_mode": "pinggy via pinggy_proxy_direct TLS; corkscrew_proxy 8791 CONNECT ok but serveo/lhr SSH closed",
   "live_url_files_synced": true,
@@ -44,9 +45,9 @@
   "recheck_get": "200",
   "recheck_post": "200",
   "recheck_free_get": "200",
-  "push_commit": null,
+  "push_commit": "69c24c2",
   "push_commit_api_base": "https://wownv-2a09-bac5-80cf-26be--3dc-49.run.pinggy-free.link",
-  "push_ok": false,
-  "remote_main": null,
-  "status_commit": null
+  "push_ok": true,
+  "remote_main": "69c24c2",
+  "status_commit": "69c24c2"
 }
