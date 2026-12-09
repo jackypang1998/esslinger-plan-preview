@@ -32,7 +32,8 @@
     "pinggy_get_post_200",
     "api_base_updated_to_serveo",
     "latest_json_restored_after_probe",
-    "need_user_notify_False"
+    "need_user_notify_False",
+    "pushed_a792835"
   ],
   "note": "keepalive 2026-12-09T11:14:29+08:00 Asia/Shanghai: local 200. Stale Pinggy wownv TLS fail. Serveo/LHR corkscrew reopen OK; API_BASE->serveo; Pinggy rotated to lduvm. No notify (path up).",
   "prior_checked_at": "2026-12-09T10:59:46+08:00",
@@ -42,5 +43,9 @@
   "recheck_get": "200",
   "recheck_post": "200",
   "recheck_pinggy_get": "200",
-  "push_commit_api_base": "https://fda58dd38676f732-101-71-52-38.serveousercontent.com"
+  "push_commit_api_base": "https://fda58dd38676f732-101-71-52-38.serveousercontent.com",
+  "push_commit": "a792835",
+  "push_ok": true,
+  "remote_main": "a792835",
+  "status_commit": "a792835"
 }
