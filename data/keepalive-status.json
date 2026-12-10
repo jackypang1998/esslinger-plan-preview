@@ -30,8 +30,8 @@
   "push_commit_api_base": "https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com",
   "push_commit": "fd8924f",
   "push_ok": true,
-  "remote_main": "586e7ab",
-  "status_commit": "586e7ab",
+  "remote_main": "3a4b55b",
+  "status_commit": "3a4b55b",
   "prior_checked_at": "2026-12-10T13:06:48+08:00",
   "events": [
     "local_server_ok",
@@ -44,7 +44,8 @@
     "quiet_no_gt3h_outage",
     "pushed_fd8924f",
     "pushed_f4ac95e",
-    "pushed_586e7ab"
+    "pushed_586e7ab",
+    "pushed_3a4b55b"
   ],
-  "note": "keepalive 2026-12-10T13:11:30+08:00 Asia/Shanghai: local 200. Serveo primary ok https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com. LHR backup rotated to https://f265e1262fddff.app.lhr.life (old 502). API_BASE unchanged. Quiet (no >3h outage). Pushed fd8924f / status 586e7ab."
+  "note": "keepalive 2026-12-10T13:11:30+08:00 Asia/Shanghai: local 200. Serveo primary ok https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com. LHR backup rotated to https://f265e1262fddff.app.lhr.life (old 502). API_BASE unchanged. Quiet (no >3h outage). Pushed fd8924f / status 3a4b55b."
 }
