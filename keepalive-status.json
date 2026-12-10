@@ -29,10 +29,10 @@
   "recheck_options": "204",
   "recheck_post": "200",
   "push_commit_api_base": "https://864bc57711796d02-101-71-52-6.serveousercontent.com",
-  "push_commit": null,
-  "push_ok": null,
-  "remote_main": null,
-  "status_commit": null,
+  "push_commit": "1a4acb8",
+  "push_ok": true,
+  "remote_main": "1a4acb8",
+  "status_commit": "1a4acb8",
   "prior_checked_at": "2026-12-10T14:59:46+08:00",
   "events": [
     "local_server_ok",
@@ -43,8 +43,8 @@
     "external_post_200",
     "lhr_backup_up",
     "pinggy_get_options_post_ok",
-    "api_base_rotated_pending_push",
-    "quiet_outage_under_3h"
+    "quiet_outage_under_3h",
+    "api_base_rotated_and_pushed"
   ],
-  "note": "keepalive 2026-12-10T15:11:01+08:00 Asia/Shanghai: local 200. Pages Serveo API_BASE was 502 (anonymous expired); reopened serveo via corkscrew:443+script -> https://864bc57711796d02-101-71-52-6.serveousercontent.com. LHR backup https://1e31dfb4665c83.app.lhr.life up. Pinggy also 200/204/200. Outage ~6m since 2026-12-10T15:05:00+08:00 (<3h); stay quiet."
+  "note": "keepalive 2026-12-10T15:11:01+08:00 Asia/Shanghai: local 200. Pages Serveo API_BASE was 502 (anonymous expired); reopened serveo via corkscrew:443+script -> https://864bc57711796d02-101-71-52-6.serveousercontent.com. LHR backup https://1e31dfb4665c83.app.lhr.life up. Pinggy also 200/204/200. Outage ~6m since 2026-12-10T15:05:00+08:00 (<3h); stay quiet. Pushed 1a4acb8."
 }
