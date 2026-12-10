@@ -28,7 +28,8 @@
     "lhr_reopened_corkscrew",
     "latest_restored_after_probe",
     "readme_lhr_updated",
-    "api_base_unchanged_no_index_change"
+    "api_base_unchanged_no_index_change",
+    "pushed_0e7815b"
   ],
   "note": "keepalive 2026-12-10T12:08:36+08:00 Asia/Shanghai: local 200. Serveo primary OK (https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com). LHR backup was 502; reopened -> https://48ffcd80553caa.app.lhr.life. API_BASE unchanged; quiet.",
   "prior_checked_at": "2026-12-10T12:03:17+08:00",
@@ -39,6 +40,10 @@
   "recheck_post": "skipped_primary_already_ok",
   "notified_for_down_since": null,
   "push_commit_api_base": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com",
-  "push_needed": true,
-  "push_reason": "README backup LHR URL + live url files"
+  "push_needed": false,
+  "push_reason": "README backup LHR URL + live url files",
+  "push_ok": true,
+  "push_commit": "0e7815b",
+  "status_commit": "0e7815b",
+  "remote_main": "0e7815b"
 }
