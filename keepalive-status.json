@@ -30,8 +30,8 @@
   "push_commit_api_base": "https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com",
   "push_commit": "f6bedc9",
   "push_ok": true,
-  "remote_main": "ead3f03",
-  "status_commit": "ead3f03",
+  "remote_main": "36faf7d",
+  "status_commit": "36faf7d",
   "prior_checked_at": "2026-12-10T12:09:30+08:00",
   "events": [
     "local_server_ok",
