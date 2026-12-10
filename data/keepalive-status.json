@@ -29,7 +29,8 @@
     "latest_restored_after_probe",
     "readme_lhr_updated",
     "api_base_unchanged_no_index_change",
-    "pushed_0e7815b"
+    "pushed_0e7815b",
+    "pushed_1df5243"
   ],
   "note": "keepalive 2026-12-10T12:08:36+08:00 Asia/Shanghai: local 200. Serveo primary OK (https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com). LHR backup was 502; reopened -> https://48ffcd80553caa.app.lhr.life. API_BASE unchanged; quiet.",
   "prior_checked_at": "2026-12-10T12:03:17+08:00",
@@ -44,6 +45,6 @@
   "push_reason": "README backup LHR URL + live url files",
   "push_ok": true,
   "push_commit": "0e7815b",
-  "status_commit": "0e7815b",
-  "remote_main": "0e7815b"
+  "status_commit": "1df5243",
+  "remote_main": "1df5243"
 }
