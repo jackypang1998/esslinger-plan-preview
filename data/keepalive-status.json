@@ -29,7 +29,8 @@
     "lhr_reopened_backup",
     "pinggy_login_internal_error",
     "api_base_updated_to_new_serveo",
-    "latest_json_restored_after_probe"
+    "latest_json_restored_after_probe",
+    "pushed_2fe8b5c"
   ],
   "note": "keepalive 2026-12-10T12:03:17+08:00 Asia/Shanghai: local 200. Pages Serveo API_BASE was 502; reopened serveo via corkscrew:443 -> https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com. LHR backup reopened. Pinggy login internal error. Brief outage since prior ok 2026-12-10T11:11:37+08:00 (<3h); stay quiet.",
   "prior_checked_at": "2026-12-10T11:11:37+08:00",
@@ -41,8 +42,8 @@
   "recheck_options": "204",
   "notified_for_down_since": null,
   "push_commit_api_base": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com",
-  "push_commit": null,
-  "push_ok": false,
-  "remote_main": null,
-  "status_commit": null
+  "push_commit": "2fe8b5c",
+  "push_ok": true,
+  "remote_main": "2fe8b5c",
+  "status_commit": "2fe8b5c"
 }
