@@ -8,8 +8,8 @@
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
 - **反馈 API 隧道（当前 API_BASE / Serveo）**: https://cff473e23d130356-104-28-245-205.serveousercontent.com
 - 备用 localhost.run: https://7881a1e7479618.app.lhr.life
-- 备用 Pinggy run: https://hqyab-2a09-bac5-21b3-26be--3dc-2e.run.pinggy-free.link
-- 备用 Pinggy free: https://cjxxh-2a09-bac5-21b3-26be--3dc-2e.free.pinggy.net
+- 备用 Pinggy run: https://ypehj-2a09-bac5-21b6-26be--3dc-74.run.pinggy-free.link
+- 备用 Pinggy free: https://kdkam-2a09-bac5-21b6-26be--3dc-74.free.pinggy.net
 
 
 ## 启动
