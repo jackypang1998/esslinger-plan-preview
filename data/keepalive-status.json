@@ -30,7 +30,8 @@
     "lhr_reopen_failed",
     "pinggy_reopened_200",
     "api_base_updated_to_new_serveo",
-    "latest_json_restored_after_probe"
+    "latest_json_restored_after_probe",
+    "pushed_2e00ed6"
   ],
   "note": "keepalive 2026-12-10T11:11:37+08:00 Asia/Shanghai: local 200. Pages Serveo API_BASE was 502; reopened serveo via corkscrew:443 -> https://fd9937e9853a3045-104-28-213-204.serveousercontent.com. Pinggy reopened. LHR failed. Brief outage since prior ok 2026-12-10T11:00:45+08:00 (<3h); stay quiet.",
   "prior_checked_at": "2026-12-10T11:00:45+08:00",
@@ -41,5 +42,9 @@
   "recheck_post": "200",
   "recheck_options": "204",
   "notified_for_down_since": null,
-  "push_commit_api_base": "https://fd9937e9853a3045-104-28-213-204.serveousercontent.com"
+  "push_commit_api_base": "https://fd9937e9853a3045-104-28-213-204.serveousercontent.com",
+  "push_commit": "2e00ed6",
+  "push_ok": true,
+  "remote_main": "2e00ed6",
+  "status_commit": "2e00ed6"
 }
