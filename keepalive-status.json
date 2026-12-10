@@ -30,8 +30,8 @@
   "push_commit_api_base": "https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com",
   "push_commit": "f6bedc9",
   "push_ok": true,
-  "remote_main": "8074b7b",
-  "status_commit": "8074b7b",
+  "remote_main": "ead3f03",
+  "status_commit": "ead3f03",
   "prior_checked_at": "2026-12-10T12:09:30+08:00",
   "events": [
     "local_server_ok",
@@ -43,7 +43,8 @@
     "api_base_rotated",
     "readme_urls_updated",
     "pushed_f6bedc9",
-    "pushed_8074b7b"
+    "pushed_8074b7b",
+    "pushed_ead3f03"
   ],
   "note": "keepalive 2026-12-10T13:06:22+08:00 Asia/Shanghai: local 200. Serveo+LHR were 502; reopened Serveo primary to https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com and LHR backup to https://1fcc63b3d7cdd1.app.lhr.life. API_BASE rotated. Pushed f6bedc9; status 8074b7b. Quiet (no >3h outage)."
 }
