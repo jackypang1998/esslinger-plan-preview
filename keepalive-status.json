@@ -28,10 +28,10 @@
   "recheck_options": "204",
   "recheck_post": "serveo_200_lhr_200",
   "push_commit_api_base": "https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com",
-  "push_commit": null,
-  "push_ok": null,
-  "remote_main": null,
-  "status_commit": null,
+  "push_commit": "fd8924f",
+  "push_ok": true,
+  "remote_main": "fd8924f",
+  "status_commit": "fd8924f",
   "prior_checked_at": "2026-12-10T13:06:48+08:00",
   "events": [
     "local_server_ok",
@@ -41,7 +41,8 @@
     "lhr_url_files_updated",
     "readme_lhr_updated",
     "latest_restored_after_probe",
-    "quiet_no_gt3h_outage"
+    "quiet_no_gt3h_outage",
+    "pushed_fd8924f"
   ],
   "note": "keepalive 2026-12-10T13:11:30+08:00 Asia/Shanghai: local 200. Serveo primary ok https://b5d7f56099cc7c28-101-71-52-38.serveousercontent.com. LHR backup rotated to https://f265e1262fddff.app.lhr.life (old 502). API_BASE unchanged. Quiet (no >3h outage)."
 }
