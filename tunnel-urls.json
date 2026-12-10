@@ -1,9 +1,9 @@
 {
   "provider": "serveo",
-  "api_base": "https://fd9937e9853a3045-104-28-213-204.serveousercontent.com",
-  "serveo": "https://fd9937e9853a3045-104-28-213-204.serveousercontent.com",
-  "lhr": null,
-  "pinggy_run": "https://vhsjg-2a09-bac1-19a0-120--3dc-13.run.pinggy-free.link",
-  "pinggy_free": "https://wxdnj-2a09-bac1-19a0-120--3dc-13.free.pinggy.net",
-  "updated_at": "2026-12-10T11:11:06+08:00"
+  "api_base": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com",
+  "serveo": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com",
+  "lhr": "https://340ff231ba6176.app.lhr.life",
+  "pinggy_run": null,
+  "pinggy_free": null,
+  "updated_at": "2026-12-10T12:03:04+08:00"
 }
