@@ -36,8 +36,8 @@
   "push_commit_api_base": "https://75569fd7c57ebba5-104-28-245-203.serveousercontent.com",
   "push_commit": "ce8e3e2",
   "push_ok": true,
-  "remote_main": "ce8e3e2",
-  "status_commit": null,
+  "remote_main": "4feba67",
+  "status_commit": "4feba67",
   "prior_checked_at": "2026-12-10T17:17:48+08:00",
   "events": [
     "local_server_ok",
