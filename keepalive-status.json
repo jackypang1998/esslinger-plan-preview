@@ -31,8 +31,8 @@
   "push_commit_api_base": "https://4c25c35d0c57d871-101-71-52-38.serveousercontent.com",
   "push_commit": "e987f21",
   "push_ok": true,
-  "remote_main": "e987f21",
-  "status_commit": null,
+  "remote_main": "167ddb2",
+  "status_commit": "167ddb2",
   "prior_checked_at": "2026-12-10T13:11:30+08:00",
   "events": [
     "local_server_ok",
@@ -46,7 +46,8 @@
     "lhr_reopen_no_url",
     "latest_restored_after_probe",
     "quiet_no_gt3h_outage",
-    "pushed_e987f21"
+    "pushed_e987f21",
+    "pushed_167ddb2"
   ],
   "note": "keepalive 2026-12-10T14:09:06+08:00 Asia/Shanghai: local 200. Serveo primary reopened https://4c25c35d0c57d871-101-71-52-38.serveousercontent.com (old b5d7… 502 after ~10m anon expiry). LHR backup not up this round. API_BASE rotated+pushed e987f21. Quiet (~49m outage <3h)."
 }
