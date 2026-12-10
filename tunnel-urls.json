@@ -1,9 +1,9 @@
 {
-  "provider": "pinggy",
-  "api_base": "https://wownv-2a09-bac5-80cf-26be--3dc-49.run.pinggy-free.link",
-  "pinggy_run": "https://wownv-2a09-bac5-80cf-26be--3dc-49.run.pinggy-free.link",
-  "pinggy_free": "https://rxfjc-2a09-bac5-80cf-26be--3dc-49.free.pinggy.net",
-  "serveo": null,
-  "lhr": null,
-  "updated_at": "2026-12-09T10:59:12+08:00"
+  "provider": "serveo",
+  "api_base": "https://b2bb033602853fd3-104-28-245-199.serveousercontent.com",
+  "serveo": "https://b2bb033602853fd3-104-28-245-199.serveousercontent.com",
+  "lhr": "https://fb0664f694ccfb.app.lhr.life",
+  "pinggy_run": "https://ascgi-2a09-bac1-1980-120--77-ae.run.pinggy-free.link",
+  "pinggy_free": "https://caxdy-2a09-bac5-80cc-26be--3dc-4b.free.pinggy.net",
+  "updated_at": "2026-12-10T09:17:15+08:00"
 }

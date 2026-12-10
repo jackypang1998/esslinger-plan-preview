@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T09:18:22+08:00",
+  "checked_at": "2026-12-10T09:19:43+08:00",
   "ok": true,
   "local_server": 200,
   "local_ok": true,
@@ -33,7 +33,8 @@
     "pinggy_still_200",
     "api_base_updated_to_new_serveo",
     "latest_json_restored_after_probe",
-    "need_user_notify_True"
+    "need_user_notify_True",
+    "pushed_25144d4"
   ],
   "note": "keepalive 2026-12-10T09:18:22+08:00 Asia/Shanghai: local 200. Pages Serveo API_BASE was 502; reopened serveo via corkscrew:443 -> https://b2bb033602853fd3-104-28-245-199.serveousercontent.com. LHR failed. Pinggy still up. Outage ~16.4h since 2026-12-09T16:55:39+08:00.",
   "prior_checked_at": "2026-12-09T11:14:40+08:00",
@@ -42,5 +43,11 @@
   "latest_restored_from": "latest.json.bak-keepalive-preprobe-20261209_111117",
   "recheck_get": "200",
   "recheck_post": "200",
-  "recheck_options": "204"
+  "recheck_options": "204",
+  "push_commit": "25144d4",
+  "push_ok": true,
+  "remote_main": "25144d4",
+  "status_commit": "25144d4",
+  "push_commit_api_base": "https://b2bb033602853fd3-104-28-245-199.serveousercontent.com",
+  "notified_for_down_since": "2026-12-09T16:55:39+08:00"
 }
