@@ -1,9 +1,5 @@
 {
-  "provider": "serveo",
-  "api_base": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com",
   "serveo": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com",
-  "lhr": "https://340ff231ba6176.app.lhr.life",
-  "pinggy_run": null,
-  "pinggy_free": null,
-  "updated_at": "2026-12-10T12:03:04+08:00"
+  "lhr": "https://48ffcd80553caa.app.lhr.life",
+  "api_base": "https://7f01f6bc11dc5f0d-101-71-52-6.serveousercontent.com"
 }
