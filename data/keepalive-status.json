@@ -49,10 +49,10 @@
     "api_base_rotated",
     "quiet_no_notify_outage_under_3h"
   ],
-  "note": "keepalive 2026-12-11T20:03:04+08:00 Asia/Shanghai: local 200; Serveo/LHR fail this round; Pinggy OK (https://lsbaq-104-28-213-200.run.pinggy-free.link) GET/OPTIONS/POST 200/204/200; push pending; no notify (<3h).",
-  "push_ok": false,
-  "push_commit": null,
-  "push_commit_api_base": null,
+  "note": "keepalive 2026-12-11T20:03:10+08:00 Asia/Shanghai: local 200; Serveo/LHR fail this round; Pinggy OK (https://lsbaq-104-28-213-200.run.pinggy-free.link) GET/OPTIONS/POST 200/204/200; push f865e9a; no notify (<3h).",
+  "push_ok": true,
+  "push_commit": "f865e9a",
+  "push_commit_api_base": "f865e9a",
   "status_commit": null,
-  "remote_main": null
+  "remote_main": "f865e9a"
 }
