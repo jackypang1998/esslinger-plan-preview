@@ -39,8 +39,8 @@
   "push_ok": true,
   "push_commit": "4742a10",
   "push_commit_api_base": "4742a10",
-  "status_commit": null,
-  "remote_main": "4742a10",
+  "status_commit": "7eafa82",
+  "remote_main": "7eafa82",
   "events": [
     "local_server_ok",
     "local_post_200",
