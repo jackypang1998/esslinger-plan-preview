@@ -1,8 +1,10 @@
 {
-  "serveo": "https://c2a80a03f52c706b-104-28-245-203.serveousercontent.com",
+  "serveo": "https://549fd6c54c91c474-104-28-245-205.serveousercontent.com",
   "lhr": "https://7881a1e7479618.app.lhr.life",
   "pinggy": "https://fwkjs-2a09-bac1-19c0-120--3dc-6c.run.pinggy-free.link",
   "pinggy_free": "https://uflsz-2a09-bac1-19c0-120--3dc-6c.free.pinggy.net",
-  "api_base": "https://c2a80a03f52c706b-104-28-245-203.serveousercontent.com",
-  "updated_at": "2026-12-11T10:15:49+08:00"
+  "api_base": "https://549fd6c54c91c474-104-28-245-205.serveousercontent.com",
+  "updated_at": "2026-12-11T13:07:24+08:00",
+  "provider": "serveo",
+  "lhr_ok": false
 }
