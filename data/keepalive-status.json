@@ -33,8 +33,8 @@
   "recheck_options": "204",
   "recheck_post": "200",
   "push_commit_api_base": "https://a6de5ce208cb5835-104-28-213-203.serveousercontent.com",
-  "push_commit": null,
-  "push_ok": false,
+  "push_commit": "891521b",
+  "push_ok": true,
   "prior_checked_at": "2026-12-10T20:03:48+08:00",
   "events": [
     "local_server_restarted",
@@ -47,10 +47,10 @@
     "lhr_reopen_failed",
     "pinggy_run_probe_000",
     "quiet_outage_under_3h",
-    "api_base_rotated_pending_push",
-    "latest_restored_from_preprobe"
+    "latest_restored_from_preprobe",
+    "api_base_rotated_and_pushed"
   ],
-  "note": "keepalive 2026-12-11T09:12:07+08:00 Asia/Shanghai: local was down, restarted 200. Pages Serveo API_BASE was 502; reopened serveo via corkscrew:443+script -> https://a6de5ce208cb5835-104-28-213-203.serveousercontent.com. LHR reopen failed. Pinggy probes 000. Outage ~171.1m since 2026-12-11T06:21:00+08:00 (box refresh; <3h); stay quiet.",
+  "note": "keepalive 2026-12-11T09:12:07+08:00 Asia/Shanghai: local was down, restarted 200. Pages Serveo API_BASE was 502; reopened serveo via corkscrew:443+script -> https://a6de5ce208cb5835-104-28-213-203.serveousercontent.com. LHR reopen failed. Pinggy probes 000. Outage ~171.1m since 2026-12-11T06:21:00+08:00 (box refresh; <3h); stay quiet. Pushed 891521b.",
   "lhr_probe": {
     "get": "reopen_failed",
     "options": "n/a",
@@ -60,5 +60,7 @@
     "run_get": "000",
     "free_url": "https://uflsz-2a09-bac1-19c0-120--3dc-6c.free.pinggy.net",
     "free_get": "000"
-  }
+  },
+  "status_commit": "891521b",
+  "remote_main": "891521b"
 }
