@@ -40,8 +40,8 @@
   "push_ok": true,
   "push_commit": "ebd3855",
   "push_commit_api_base": "ebd3855",
-  "status_commit": null,
-  "remote_main": null,
+  "status_commit": "6803134",
+  "remote_main": "6803134",
   "events": [
     "local_server_ok",
     "local_post_200",
