@@ -53,6 +53,6 @@
   "push_ok": true,
   "push_commit": "f865e9a",
   "push_commit_api_base": "f865e9a",
-  "status_commit": null,
-  "remote_main": "f865e9a"
+  "status_commit": "efddbdd",
+  "remote_main": "efddbdd"
 }
