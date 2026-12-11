@@ -18,9 +18,9 @@
   "notified_for_down_since": null,
   "user_notified_at": null,
   "server_pid": 44192,
-  "serveo_ssh_pid": 99387,
+  "serveo_ssh_pid": 99389,
   "serveo_outer_pid": 99387,
-  "serveo_inner_ssh_pid": 99387,
+  "serveo_inner_ssh_pid": 99389,
   "lhr_ssh_pid": null,
   "pinggy_ssh_pid": null,
   "pinggy_supervisor_pid": null,
@@ -51,5 +51,7 @@
     "get": "reopen_failed",
     "options": "n/a",
     "head": "n/a"
-  }
+  },
+  "status_commit": "2c54ef5",
+  "remote_main": "2c54ef5"
 }
