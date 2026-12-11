@@ -6,7 +6,7 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Serveo）**: https://a6de5ce208cb5835-104-28-213-203.serveousercontent.com
+- **反馈 API 隧道（当前 API_BASE / Serveo）**: https://0dfef3982baba381-104-28-213-200.serveousercontent.com
 - 备用 localhost.run: https://7881a1e7479618.app.lhr.life
 - 备用 Pinggy run: https://fwkjs-2a09-bac1-19c0-120--3dc-6c.run.pinggy-free.link
 - 备用 Pinggy free: https://uflsz-2a09-bac1-19c0-120--3dc-6c.free.pinggy.net
