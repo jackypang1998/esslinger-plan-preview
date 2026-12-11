@@ -35,9 +35,9 @@
   "pinggy_ssh_pid": null,
   "pinggy_supervisor_pid": null,
   "live_url_files_synced": true,
-  "push_ok": null,
-  "push_commit": null,
-  "push_commit_api_base": null,
+  "push_ok": true,
+  "push_commit": "f1e3edb",
+  "push_commit_api_base": "f1e3edb",
   "status_commit": null,
   "remote_main": null,
   "events": [
@@ -50,7 +50,8 @@
     "external_post_200",
     "api_base_updated",
     "lhr_reopen_failed",
-    "quiet_no_notify_outage_under_3h"
+    "quiet_no_notify_outage_under_3h",
+    "push_ok_f1e3edb"
   ],
-  "note": "keepalive 2026-12-11T14:15:51+08:00 Asia/Shanghai: local 200. Old Serveo 502; reopened -> https://564385a95dc83c5a-104-28-245-205.serveousercontent.com. External GET/OPTIONS/POST ok. LHR reopen failed. No notify (outage <3h)."
+  "note": "keepalive 2026-12-11T14:15:51+08:00 Asia/Shanghai: local 200. Old Serveo 502; reopened -> https://564385a95dc83c5a-104-28-245-205.serveousercontent.com. External GET/OPTIONS/POST ok. Pushed f1e3edb. LHR reopen failed. No notify (outage <3h)."
 }
