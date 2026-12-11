@@ -30,8 +30,8 @@
   "notified_for_down_since": null,
   "user_notified_at": null,
   "live_url_files_synced": true,
-  "push_ok": null,
-  "push_commit": null,
+  "push_ok": true,
+  "push_commit": "134b159",
   "push_commit_api_base": "https://d2e397909cecd1a2-104-28-213-200.serveousercontent.com",
   "lhr_probe": {
     "get": "reopen_failed",
@@ -47,8 +47,11 @@
     "external_options_204",
     "external_post_200",
     "api_base_updated",
+    "push_ok_134b159",
     "lhr_reopen_failed",
     "quiet_no_notify_outage_under_3h"
   ],
-  "note": "keepalive 2026-12-11T14:05:09+08:00 Asia/Shanghai: local 200. Old Serveo 502; reopened -> https://d2e397909cecd1a2-104-28-213-200.serveousercontent.com. External GET/OPTIONS/POST ok. LHR reopen failed. No notify (outage <3h)."
+  "note": "keepalive 2026-12-11T14:05:09+08:00 Asia/Shanghai: local 200. Old Serveo 502; reopened -> https://d2e397909cecd1a2-104-28-213-200.serveousercontent.com. External GET/OPTIONS/POST ok. Pushed 134b159. LHR reopen failed. No notify (outage <3h).",
+  "status_commit": null,
+  "remote_main": null
 }
