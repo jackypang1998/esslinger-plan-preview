@@ -37,8 +37,8 @@
   "push_ok": true,
   "push_commit": "c59b25a",
   "push_commit_api_base": "c59b25a",
-  "status_commit": null,
-  "remote_main": null,
+  "status_commit": "43868f4",
+  "remote_main": "43868f4",
   "events": [
     "local_server_ok",
     "serveo_preferred_failed",
