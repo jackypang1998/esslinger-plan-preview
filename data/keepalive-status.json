@@ -38,8 +38,8 @@
   "push_ok": true,
   "push_commit": "f1e3edb",
   "push_commit_api_base": "f1e3edb",
-  "status_commit": null,
-  "remote_main": null,
+  "status_commit": "54569f7",
+  "remote_main": "54569f7",
   "events": [
     "local_server_ok",
     "serveo_external_502",
