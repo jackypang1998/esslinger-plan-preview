@@ -52,6 +52,6 @@
   "push_ok": true,
   "push_commit": "295e521",
   "push_commit_api_base": "295e521",
-  "status_commit": null,
-  "remote_main": "295e521"
+  "status_commit": "faf44ad",
+  "remote_main": "faf44ad"
 }
