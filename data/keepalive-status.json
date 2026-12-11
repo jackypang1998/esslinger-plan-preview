@@ -30,8 +30,8 @@
   "recheck_options": "204",
   "recheck_post": "200",
   "push_commit_api_base": "https://094716124bf4e6ff-104-28-213-205.serveousercontent.com",
-  "push_commit": null,
-  "push_ok": null,
+  "push_commit": "6c1d1de",
+  "push_ok": true,
   "prior_checked_at": "2026-12-11T10:16:11+08:00",
   "events": [
     "local_server_ok",
@@ -43,12 +43,14 @@
     "external_post_200",
     "lhr_reopen_failed",
     "quiet_outage_under_3h",
-    "api_base_rotated_pending_push"
+    "api_base_rotated_and_pushed"
   ],
-  "note": "keepalive 2026-12-11T11:04:10+08:00 Asia/Shanghai: local 200. Serveo process gone / old API_BASE 502 (timeout ~10:37). Reopened serveo via corkscrew:443+script -> https://094716124bf4e6ff-104-28-213-205.serveousercontent.com. LHR reopen failed. Outage ~26.4m since 2026-12-11T10:37:47+08:00 (<3h); stay quiet.",
+  "note": "keepalive 2026-12-11T11:04:10+08:00 Asia/Shanghai: local 200. Serveo process gone / old API_BASE 502 (timeout ~10:37). Reopened serveo via corkscrew:443+script -> https://094716124bf4e6ff-104-28-213-205.serveousercontent.com. LHR reopen failed. Outage ~26.4m since 2026-12-11T10:37:47+08:00 (<3h); stay quiet. Pushed 6c1d1de.",
   "lhr_probe": {
     "get": "reopen_failed",
     "options": "n/a",
     "head": "n/a"
-  }
+  },
+  "status_commit": null,
+  "remote_main": null
 }
