@@ -35,9 +35,9 @@
   "pinggy_ssh_pid": null,
   "pinggy_supervisor_pid": null,
   "live_url_files_synced": true,
-  "push_ok": null,
-  "push_commit": null,
-  "push_commit_api_base": null,
+  "push_ok": true,
+  "push_commit": "5e3cefd",
+  "push_commit_api_base": "5e3cefd",
   "status_commit": "904f9b8",
   "remote_main": "904f9b8",
   "events": [
@@ -51,7 +51,8 @@
     "external_options_204",
     "external_post_200",
     "api_base_updated",
-    "quiet_no_notify_outage_under_3h"
+    "quiet_no_notify_outage_under_3h",
+    "push_ok_5e3cefd"
   ],
   "note": "keepalive 2026-12-11T15:05:21+08:00 Asia/Shanghai: local GET/POST 200. Old Serveo 564385a expired (anonymous 10min limit, log 14:24:44) -> external 502; reopened via corkscrew 8791 -> https://6b6db1e9fd779efa-104-28-213-205.serveousercontent.com. External GET 200 / OPTIONS 204 / POST 200. Outage ~40min <3h, no notify.",
   "initial_external_get": 502,
