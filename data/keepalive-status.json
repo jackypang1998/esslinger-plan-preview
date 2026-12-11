@@ -39,8 +39,8 @@
   "push_ok": true,
   "push_commit": "81ad1b3",
   "push_commit_api_base": "81ad1b3",
-  "status_commit": null,
-  "remote_main": "81ad1b3",
+  "status_commit": "dc1e454",
+  "remote_main": "dc1e454",
   "events": [
     "local_server_ok",
     "local_post_200",
