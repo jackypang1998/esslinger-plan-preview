@@ -38,8 +38,8 @@
   "push_ok": true,
   "push_commit": "5e3cefd",
   "push_commit_api_base": "5e3cefd",
-  "status_commit": "904f9b8",
-  "remote_main": "904f9b8",
+  "status_commit": "5d80841",
+  "remote_main": "5d80841",
   "events": [
     "local_server_ok",
     "local_post_200",
