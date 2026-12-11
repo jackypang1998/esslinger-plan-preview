@@ -30,8 +30,8 @@
   "recheck_options": "204",
   "recheck_post": "200",
   "push_commit_api_base": "https://6d63eec74c95935c-104-28-245-205.serveousercontent.com",
-  "push_commit": null,
-  "push_ok": false,
+  "push_commit": "fb29bec",
+  "push_ok": true,
   "prior_checked_at": "2026-12-11T11:07:18+08:00",
   "events": [
     "local_server_ok",
@@ -42,12 +42,15 @@
     "external_options_204",
     "external_post_200",
     "lhr_reopen_failed",
-    "quiet_no_notify_under_3h"
+    "quiet_no_notify_under_3h",
+    "push_ok_fb29bec"
   ],
-  "note": "keepalive 2026-12-11T12:04:26+08:00 Asia/Shanghai: local 200. Serveo 502->reopened -> https://6d63eec74c95935c-104-28-245-205.serveousercontent.com. External GET/OPTIONS/POST ok. LHR reopen failed. Push pending. No notify (<3h).",
+  "note": "keepalive 2026-12-11T12:04:40+08:00 Asia/Shanghai: local 200. Serveo stale 502 reopened -> https://6d63eec74c95935c-104-28-245-205.serveousercontent.com. External GET/OPTIONS/POST ok. LHR reopen failed. Pushed fb29bec. No notify (<3h).",
   "lhr_probe": {
     "get": "reopen_failed",
     "options": "n/a",
     "head": "n/a"
-  }
+  },
+  "status_commit": "fb29bec",
+  "remote_main": "fb29bec"
 }
