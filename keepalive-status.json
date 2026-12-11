@@ -41,5 +41,10 @@
     "api_base_rotated",
     "quiet_no_notify_outage_under_3h"
   ],
-  "note": "keepalive 2026-12-11T19:05:24+08:00 Asia/Shanghai: local 200; Serveo preferred OK (https://0762584940a8e938-101-71-52-38.serveousercontent.com); GET/OPTIONS/POST 200/204/200; short outage after prior LHR died; push pending; no notify (<3h)."
+  "note": "keepalive 2026-12-11T19:05:24+08:00 Asia/Shanghai: local 200; Serveo preferred OK (https://0762584940a8e938-101-71-52-38.serveousercontent.com); GET/OPTIONS/POST 200/204/200; short outage after prior LHR died; push 65e0985; no notify (<3h).",
+  "push_ok": true,
+  "push_commit": "65e0985",
+  "push_commit_api_base": "65e0985",
+  "status_commit": "65e0985",
+  "remote_main": "65e0985"
 }
