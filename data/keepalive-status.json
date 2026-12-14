@@ -60,7 +60,7 @@
     "outage_ended_no_new_notify"
   ],
   "note": "keepalive 2026-12-14T11:09:16+08:00 Asia/Shanghai: local 8765 ok; reopened Serveo via corkscrew:443; API_BASE=https://de71983765b649f5-101-71-52-38.serveousercontent.com; LHR still fail; Pinggy skipped (routine names only serveo/localhost.run); POST 200 GET 200000; outage since 2026-12-11 ended; already notified earlier — stay quiet.",
-  "push_ok": false,
-  "push_commit": null,
+  "push_ok": true,
+  "push_commit": "b014172",
   "push_commit_api_base": "https://de71983765b649f5-101-71-52-38.serveousercontent.com"
 }
