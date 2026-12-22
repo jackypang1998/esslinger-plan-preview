@@ -6,7 +6,7 @@
 
 - **主入口（GitHub Pages，可读可批）**: https://jackypang1998.github.io/esslinger-plan-preview/  
 - 用户只打开上面这个地址即可批注；隧道地址会轮换，对用户透明。
-- **反馈 API 隧道（当前 API_BASE / Serveo:443）**: https://8b85f8c85dd7895b-69-195-161-115.serveousercontent.com
+- **反馈 API 隧道（当前 API_BASE / Serveo:443）**: https://9bcdb6d86596bdd4-69-195-161-124.serveousercontent.com
 - 备用 localhost.run: （本轮未保留）
 
 
